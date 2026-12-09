@@ -1,19 +1,20 @@
 import './styles.css';
 import { t, fmtDate, LANGS, type Lang } from './i18n';
 import {
-  questionBank, startRun, answer, tierBreakdown, LIVES, DEADLINE_SECONDS, HINT_COST,
-  type RunState, type Tier, type Question,
+  questionBank, startRun, answer, kindBreakdown, LIVES, DEADLINE_SECONDS, HINT_COST,
+  type RunState, type Answer, type Question,
 } from './game';
 import { loadStats, recordRun, saveStats } from './storage';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 
 let lang: Lang = (localStorage.getItem('lobbly.lang') as Lang) || 'en';
-let mode: 'classic' | 'deadline' = 'classic';
+let deadlineMode = false;
+let proMode = false;
 let state: RunState | null = null;
-let revealResult: { correct: boolean; gained: number; chosenIndex: number | null } | null = null;
+let revealResult: { correct: boolean; gained: number; chosen: Answer | null } | null = null;
 let stats = loadStats();
-let revealedHints = new Set<string>();
+let hintRevealed = false;
 let deadlineTimer: number | null = null;
 let deadlineRemaining = DEADLINE_SECONDS;
 let runRecorded = false;
@@ -38,8 +39,14 @@ function starsRow(lives: number): string {
   return s;
 }
 
-function tierName(tier: Tier): string {
-  return t(lang, `tier.${tier}`);
+function nameSizeClass(name: string): string {
+  if (name.length <= 40) return 'org-s';
+  if (name.length <= 70) return 'org-m';
+  return 'org-l';
+}
+
+function kindLabel(kind: Answer): string {
+  return t(lang, kind === 'real' ? 'kind.real' : 'kind.fake');
 }
 
 function homeScreen(): string {
@@ -58,8 +65,12 @@ function homeScreen(): string {
         </select>
       </label>
       <label class="mode-toggle">
-        <input type="checkbox" id="mode" ${mode === 'deadline' ? 'checked' : ''}>
+        <input type="checkbox" id="deadline" ${deadlineMode ? 'checked' : ''}>
         <span>${t(lang, 'app.deadline')}</span>
+      </label>
+      <label class="mode-toggle">
+        <input type="checkbox" id="pro" ${proMode ? 'checked' : ''}>
+        <span>${t(lang, 'app.pro')}</span>
       </label>
     </div>
     <button class="btn primary" id="start">${t(lang, 'app.start')}</button>
@@ -72,10 +83,10 @@ function homeScreen(): string {
       </dl>
       <h3>${t(lang, 'app.statsAccuracy')}</h3>
       <ul class="tier-stats">
-        ${([1, 2, 3] as Tier[]).map((tier) => {
-          const s = stats.tier[tier];
+        ${(['real', 'fake'] as Answer[]).map((kind) => {
+          const s = stats.kind[kind];
           const pct = s.total ? Math.round((100 * s.correct) / s.total) : 0;
-          return `<li><span class="tier-name">${tierName(tier)}</span><span class="bar"><span class="bar-fill t${tier}" style="width:${pct}%"></span></span><span class="pct">${s.total ? pct + '%' : '—'}</span></li>`;
+          return `<li><span class="tier-name">${kindLabel(kind)}</span><span class="bar"><span class="bar-fill k-${kind}" style="width:${pct}%"></span></span><span class="pct">${s.total ? pct + '%' : '—'}</span></li>`;
         }).join('')}
       </ul>
       <button class="btn ghost" id="reset-stats">${t(lang, 'app.statsReset')}</button>
@@ -86,9 +97,7 @@ function homeScreen(): string {
 function questionScreen(): string {
   if (!state) return '';
   const shownIndex = revealResult !== null ? state.index - 1 : state.index;
-  const rq = state.order[shownIndex];
-  const q = rq.question;
-  const tier = tierName(q.tier);
+  const q = state.order[shownIndex].question;
   const showReveal = revealResult !== null;
   return `
   <section class="card game">
@@ -96,34 +105,32 @@ function questionScreen(): string {
       <div class="lives" aria-label="${t(lang, 'lives.label')}">${starsRow(state.lives)}</div>
       <div class="score">${state.score}</div>
     </header>
-    <div class="acronym-block">
-      <p class="tier-label">${tier}</p>
-      <p class="acronym">${esc(q.acronym)}</p>
-      ${hintsBlock(q)}
+    <div class="org-block">
+      <p class="org-name ${nameSizeClass(q.name)}">${esc(q.name)}</p>
+      ${hintBlock(q)}
     </div>
     ${showReveal ? revealPanel() : `
-      <p class="options-label" id="options-label">${t(lang, 'card.options')} <span class="muted key-hint">${t(lang, 'card.keyHint')}</span></p>
-      <div class="options" role="group" aria-labelledby="options-label">
-        ${rq.options.map((o, i) => `<button class="option" data-index="${i}"><span class="key">${i + 1}</span><span class="org-name">${esc(o)}</span></button>`).join('')}
+      <p class="options-label" id="options-label">${t(lang, 'card.question')} <span class="muted key-hint">${t(lang, 'card.keyHint')}</span></p>
+      <div class="answers" role="group" aria-labelledby="options-label">
+        <button class="answer-btn answer-real" data-choice="real" aria-keyshortcuts="ArrowLeft">${t(lang, 'card.real')} <span class="key">←</span></button>
+        <button class="answer-btn answer-fake" data-choice="fake" aria-keyshortcuts="ArrowRight">${t(lang, 'card.fake')} <span class="key">→</span></button>
       </div>
       ${state.mode === 'deadline' ? `<div class="deadline"><div class="deadline-bar" style="width:${(deadlineRemaining / DEADLINE_SECONDS) * 100}%"></div><span>${deadlineRemaining}${t(lang, 'card.deadlineLeft')}</span></div>` : ''}
     `}
   </section>`;
 }
 
-function hintsBlock(q: Question): string {
-  const cell = (key: string, value: string | null, extra = '') => {
-    if (revealResult !== null || revealedHints.has(key)) {
-      return `<td>${esc(value ?? '—')}${extra}</td>`;
-    }
-    const label = { budget: 'card.budget', country: 'card.country', category: 'card.category' }[key] ?? key;
-    return `<td><button class="hint-reveal" data-hint="${key}" aria-label="${t(lang, 'card.revealHint')} — ${t(lang, label)} (−${HINT_COST})">•••••</button></td>`;
-  };
+function hintBlock(q: Question): string {
+  if (state?.pro) return `<p class="muted small hint-penalty">${t(lang, 'card.proMode')}</p>`;
+  if (revealResult !== null || hintRevealed) {
+    return `
+      <table class="hints" aria-label="${t(lang, 'card.hint')}">
+        <tr><th>${t(lang, 'card.hint')}</th><td>${esc(q.sector)} · ${esc(q.country)}</td></tr>
+      </table>`;
+  }
   return `
       <table class="hints" aria-label="${t(lang, 'card.hint')}">
-        <tr><th>${t(lang, 'card.budget')}</th>${cell('budget', q.hints.budgetBand, q.hints.financialYear ? ` <span class="muted">(${t(lang, 'card.year')} ${esc(q.hints.financialYear)})</span>` : '')}</tr>
-        <tr><th>${t(lang, 'card.country')}</th>${cell('country', q.hints.country)}</tr>
-        <tr><th>${t(lang, 'card.category')}</th>${cell('category', q.hints.category)}</tr>
+        <tr><th>${t(lang, 'card.hint')}</th><td><button class="hint-reveal" data-hint="sector-country" aria-label="${t(lang, 'card.revealHint')} — ${t(lang, 'card.hint')} (−${HINT_COST})">•••••</button></td></tr>
       </table>
       <p class="muted small hint-penalty">${t(lang, 'card.hintPenalty', { n: HINT_COST })}</p>`;
 }
@@ -133,7 +140,24 @@ function revealPanel(): string {
   const rq = state.order[state.index - 1];
   const q = rq?.question;
   if (!q) return '';
-  const { correct, gained, chosenIndex } = revealResult;
+  const { correct, gained, chosen } = revealResult;
+  const real = q.answer === 'real';
+  const details = real ? `
+    <p class="reveal-real-since">${esc(q.registeredSince ? t(lang, 'reveal.realSince', { year: q.registeredSince }) : '')}</p>
+    <dl class="register-details">
+      <div><dt>${t(lang, 'reveal.registerId')}</dt><dd>${esc(q.registerId ?? '')}</dd></div>
+      <div><dt>${t(lang, 'reveal.country')}</dt><dd>${esc(q.country)}</dd></div>
+      <div><dt>${t(lang, 'reveal.category')}</dt><dd>${esc(q.category ?? '')}</dd></div>
+      <div><dt>${t(lang, 'reveal.sector')}</dt><dd>${esc(q.sector)}</dd></div>
+    </dl>
+    <p class="reveal-band">${esc(q.budgetBand ? t(lang, 'reveal.band', { band: q.budgetBand }) : '')}</p>
+    <a class="register-link" href="${q.registerUrl}" target="_blank" rel="noopener noreferrer">${t(lang, 'reveal.registerEntry')}</a>
+    <p class="muted small">${t(lang, 'reveal.selfDeclared')}</p>` : `
+    <p class="reveal-fake-note">${t(lang, 'reveal.fakeNote')}</p>
+    <p class="contrast-title">${t(lang, 'reveal.contrastTitle')}</p>
+    <ul class="contrast">
+      ${(q.contrast ?? []).map((c) => `<li><span class="org-name">${esc(c.name)}</span> <a href="${c.registerUrl}" target="_blank" rel="noopener noreferrer">↗</a></li>`).join('')}
+    </ul>`;
   return `
   <div class="reveal" aria-live="polite">
     <p class="reveal-verdict ${correct ? 'verdict-correct' : 'verdict-wrong'}">
@@ -141,23 +165,16 @@ function revealPanel(): string {
       <span>${correct ? t(lang, 'reveal.correct') : t(lang, 'reveal.wrong')}</span>
       ${correct ? `<span class="gained">${t(lang, 'reveal.gained', { n: gained })}</span>` : ''}
     </p>
-    ${!correct ? `<p class="right-answer"><span>${t(lang, 'reveal.rightAnswer')}:</span> <strong class="org-name">${esc(q.correctName)}</strong></p>` : ''}
-    ${chosenIndex !== null && !correct && chosenIndex >= 0 ? `<p class="chosen muted">${esc(rq.options[chosenIndex])}</p>` : ''}
-    <p class="description">${esc(q.description ?? '')}</p>
-    <dl class="register-details">
-      <div><dt>${t(lang, 'reveal.registerId')}</dt><dd>${esc(q.registerId)}</dd></div>
-      <div><dt>${t(lang, 'card.budget')}</dt><dd>${esc(q.hints.budgetBand ?? '—')}</dd></div>
-      <div><dt>${t(lang, 'card.category')}</dt><dd>${esc(q.hints.category ?? '—')}</dd></div>
-    </dl>
-    <a class="register-link" href="${q.registerUrl}" target="_blank" rel="noopener noreferrer">${t(lang, 'reveal.registerEntry')}</a>
-    <p class="muted small">${t(lang, 'reveal.selfDeclared')}</p>
+    ${!correct && chosen ? `<p class="chosen muted">${t(lang, 'reveal.youSaid', { choice: kindLabel(chosen) })}</p>` : ''}
+    <p class="reveal-kind ${real ? 'kind-real' : 'kind-fake'}">${real ? t(lang, 'reveal.realTitle') : t(lang, 'reveal.fakeTitle')}</p>
+    ${details}
     <button class="btn primary" id="next">${t(lang, 'reveal.continue')}</button>
   </div>`;
 }
 
 function endScreen(): string {
   if (!state) return '';
-  const breakdown = tierBreakdown(state);
+  const breakdown = kindBreakdown(state);
   const missed = state.answered.filter((a) => !a.correct);
   const cleared = state.lives > 0;
   return `
@@ -170,15 +187,17 @@ function endScreen(): string {
     </div>
     <h2>${t(lang, 'end.breakdown')}</h2>
     <ul class="tier-stats">
-      ${([1, 2, 3] as Tier[]).map((tier) => {
-        const s = breakdown[tier];
-        return `<li><span class="tier-name">${tierName(tier)}</span><span class="bar"><span class="bar-fill t${tier}" style="width:${s.total ? (100 * s.correct) / s.total : 0}%"></span></span><span class="pct">${s.correct}/${s.total}</span></li>`;
+      ${(['real', 'fake'] as Answer[]).map((kind) => {
+        const s = breakdown[kind];
+        return `<li><span class="tier-name">${kindLabel(kind)}</span><span class="bar"><span class="bar-fill k-${kind}" style="width:${s.total ? (100 * s.correct) / s.total : 0}%"></span></span><span class="pct">${s.correct}/${s.total}</span></li>`;
       }).join('')}
     </ul>
     <h2>${t(lang, 'end.missed')}</h2>
     ${missed.length === 0 ? `<p class="muted">${t(lang, 'end.missedEmpty')}</p>` : `
     <ul class="homework">
-      ${missed.map((m) => `<li><span class="org-name">${esc(m.question.acronym)}</span> — ${esc(m.question.correctName)} <a href="${m.question.registerUrl}" target="_blank" rel="noopener noreferrer">↗</a></li>`).join('')}
+      ${missed.map((m) => m.question.answer === 'real'
+        ? `<li><span class="org-name">${esc(m.question.name)}</span> <a href="${m.question.registerUrl}" target="_blank" rel="noopener noreferrer">${t(lang, 'end.wasReal')}</a></li>`
+        : `<li><span class="org-name">${esc(m.question.name)}</span> <span class="muted small">${t(lang, 'end.wasFake')}</span></li>`).join('')}
     </ul>`}
     <p class="muted">${t(lang, 'end.seed')}: <code>${state.seed}</code></p>
     <div class="end-actions">
@@ -194,6 +213,7 @@ function footer(): string {
   return `
   <footer class="footer">
     <p>${t(lang, 'footer.data', { date: fmtDate(questionBank.snapshotDate, lang) })} <a href="https://transparency-register.europa.eu/" target="_blank" rel="noopener noreferrer">${t(lang, 'footer.source')}</a></p>
+    <p class="muted small">${t(lang, 'footer.fakes')}</p>
     <p class="muted small">${t(lang, 'footer.disclaimer')}</p>
   </footer>`;
 }
@@ -208,12 +228,12 @@ function render() {
   } else if (state.index >= state.order.length || state.lives <= 0) {
     if (!runRecorded) {
       runRecorded = true;
-      const breakdown = tierBreakdown(state);
+      const breakdown = kindBreakdown(state);
       stats = recordRun(stats, {
         score: state.score,
         bestStreak: state.bestStreak,
-        learned: state.answered.filter((a) => a.correct).map((a) => a.question.acronym),
-        tier: breakdown,
+        learned: state.answered.filter((a) => a.correct).map((a) => a.question.name),
+        kind: breakdown,
       });
     }
     app.innerHTML = endScreen() + footer();
@@ -226,10 +246,11 @@ function render() {
 
 function wireHome() {
   document.getElementById('lang')?.addEventListener('change', (e) => setLang((e.target as HTMLSelectElement).value as Lang));
-  document.getElementById('mode')?.addEventListener('change', (e) => { mode = (e.target as HTMLInputElement).checked ? 'deadline' : 'classic'; });
+  document.getElementById('deadline')?.addEventListener('change', (e) => { deadlineMode = (e.target as HTMLInputElement).checked; });
+  document.getElementById('pro')?.addEventListener('change', (e) => { proMode = (e.target as HTMLInputElement).checked; });
   document.getElementById('start')?.addEventListener('click', startNewRun);
   document.getElementById('reset-stats')?.addEventListener('click', () => {
-    stats = { bestScore: 0, bestStreak: 0, runs: 0, learned: [], tier: { 1: { correct: 0, total: 0 }, 2: { correct: 0, total: 0 }, 3: { correct: 0, total: 0 } } };
+    stats = { bestScore: 0, bestStreak: 0, runs: 0, learned: [], kind: { real: { correct: 0, total: 0 }, fake: { correct: 0, total: 0 } } };
     saveStats(stats);
     render();
   });
@@ -237,9 +258,9 @@ function wireHome() {
 
 function startNewRun() {
   const seed = Math.floor(Math.random() * 2 ** 31);
-  state = startRun(seed, mode, questionBank.questions);
+  state = startRun(seed, deadlineMode ? 'deadline' : 'classic', proMode, questionBank.questions);
   revealResult = null;
-  revealedHints = new Set();
+  hintRevealed = false;
   runRecorded = false;
   if (state.order.length === 0) {
     state = null;
@@ -247,6 +268,7 @@ function startNewRun() {
   }
   render();
   startDeadlineIfNeeded();
+  document.querySelector<HTMLButtonElement>('.answer-real')?.focus();
 }
 
 function stopDeadline() {
@@ -268,43 +290,44 @@ function startDeadlineIfNeeded() {
     if (label) label.textContent = `${deadlineRemaining}${t(lang, 'card.deadlineLeft')}`;
     if (deadlineRemaining <= 0) {
       stopDeadline();
-      submitAnswer(-1);
+      submitAnswer('real');
     }
   }, 1000);
 }
 
 function wireQuestion() {
-  const buttons = document.querySelectorAll<HTMLButtonElement>('.option');
-  buttons.forEach((b) => b.addEventListener('click', () => submitAnswer(Number(b.dataset.index))));
+  document.querySelectorAll<HTMLButtonElement>('.answer-btn').forEach((b) =>
+    b.addEventListener('click', () => submitAnswer(b.dataset.choice as Answer))
+  );
   document.querySelectorAll<HTMLButtonElement>('.hint-reveal').forEach((b) =>
-    b.addEventListener('click', () => revealHint(b.dataset.hint ?? ''))
+    b.addEventListener('click', () => revealHint())
   );
 }
 
-function revealHint(key: string) {
-  if (!state || revealResult !== null || revealedHints.has(key) || !['budget', 'country', 'category'].includes(key)) return;
-  revealedHints.add(key);
+function revealHint() {
+  if (!state || revealResult !== null || hintRevealed || state.pro) return;
+  hintRevealed = true;
   state = { ...state, score: Math.max(0, state.score - HINT_COST) };
   render();
 }
 
-function submitAnswer(index: number) {
+function submitAnswer(choice: Answer) {
   if (!state || revealResult) return;
   stopDeadline();
-  const res = answer(state, index);
+  const res = answer(state, choice);
   state = res.state;
-  revealResult = { correct: res.correct, gained: res.gained, chosenIndex: index >= 0 ? index : null };
+  revealResult = { correct: res.correct, gained: res.gained, chosen: choice };
   render();
 }
 
 function wireReveal() {
   document.getElementById('next')?.addEventListener('click', () => {
     revealResult = null;
-    revealedHints = new Set();
+    hintRevealed = false;
     render();
     if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
       startDeadlineIfNeeded();
-      document.querySelector<HTMLButtonElement>('.option')?.focus();
+      document.querySelector<HTMLButtonElement>('.answer-real')?.focus();
     }
   });
 }
@@ -313,7 +336,9 @@ function wireEnd() {
   document.getElementById('again')?.addEventListener('click', startNewRun);
   document.getElementById('home')?.addEventListener('click', () => { state = null; render(); });
   document.getElementById('share')?.addEventListener('click', async () => {
-    const text = state ? `Lobbly — ${state.score} pts, best streak ${state.bestStreak}, ${state.answered.filter((a) => a.correct).length}/${state.answered.length} correct. Data: EU Transparency Register (snapshot ${questionBank.snapshotDate}).` : '';
+    const text = state
+      ? `Too Real To Be True — ${state.score} pts, best streak ${state.bestStreak}, ${state.answered.filter((a) => a.correct).length}/${state.answered.length} correct. Real names: EU Transparency Register (snapshot ${questionBank.snapshotDate}); fakes made up for the game.`
+      : '';
     try {
       await navigator.clipboard.writeText(text);
       const el = document.getElementById('share-copied');
@@ -327,9 +352,9 @@ function wireEnd() {
 
 document.addEventListener('keydown', (e) => {
   if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
-    const n = Number(e.key);
-    if (n >= 1 && n <= 4) submitAnswer(n - 1);
-    else if (n >= 5 && n <= 7) revealHint(['budget', 'country', 'category'][n - 5]);
+    if (e.key === 'ArrowLeft') { e.preventDefault(); submitAnswer('real'); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); submitAnswer('fake'); }
+    else if (e.key === 'h' || e.key === 'H') revealHint();
     return;
   }
   if (state && revealResult !== null && (e.key === 'Enter' || e.key === ' ')) {

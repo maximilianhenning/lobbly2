@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Decode the Brussels bubble: match real EU Transparency Register acronyms to their full names.",
+  "description": "Too Real To Be True — Brussels lobby organisations: real (EU Transparency Register) or made up?",
   "scripts": {
     "build:bank": "node scripts/build-bank.mjs",
     "validate": "node scripts/validate-bank.mjs",

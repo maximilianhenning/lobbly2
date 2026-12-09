@@ -43,14 +43,20 @@ function normHeader(h) {
     .trim();
 }
 
+// Aliases are compared after the same normalisation the headers go through,
+// so "register_id", "Register ID" and "register id" all match.
+const FIELD_ALIASES_NORM = new Map(
+  Object.entries(FIELD_ALIASES).map(([field, aliases]) => [field, new Set(aliases.map(normHeader))]),
+);
+
 function mapHeaders(headers, where) {
   const mapping = {};
   const used = new Set();
-  for (const [field, aliases] of Object.entries(FIELD_ALIASES)) {
+  for (const [field, aliases] of FIELD_ALIASES_NORM) {
     for (const h of headers) {
       const nh = normHeader(h);
       if (used.has(nh)) continue;
-      if (aliases.includes(nh)) {
+      if (aliases.has(nh)) {
         mapping[field] = h;
         used.add(nh);
         break;
@@ -187,8 +193,8 @@ export function parseRegisterDump(file) {
     throw new Error(`Register dump not found: ${file}. Place a dump (XML/CSV/JSON) as documented in the README, or run: make fetch`);
   }
   const stat = fs.statSync(file);
-  if (!stat.isFile() || stat.size < 100) {
-    throw new Error(`Register dump is empty or unreadable: ${file}`);
+  if (!stat.isFile()) {
+    throw new Error(`Register dump is not a readable file: ${file}`);
   }
   const head = fs.readFileSync(file, { encoding: 'utf8', start: 0, end: 4095 }) ?? '';
   const trimmed = head.replace(/^\uFEFF/, '').trimStart();

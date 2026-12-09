@@ -1,24 +1,29 @@
 import bank from './data/question-bank.json' with { type: 'json' };
 
+export type Answer = 'real' | 'fake';
 export type Tier = 1 | 2 | 3;
+
+export interface ContrastEntry {
+  name: string;
+  registerId: string;
+  registerUrl: string;
+}
 
 export interface Question {
   id: string;
-  tier: Tier;
-  acronym: string;
-  correctName: string;
-  distractors: string[];
-  hints: {
-    country: string | null;
-    budgetBand: string | null;
-    budgetKind: string | null;
-    financialYear: string | null;
-    category: string | null;
-  };
-  description: string | null;
-  interests: string[];
-  registerId: string;
-  registerUrl: string;
+  name: string;
+  answer: Answer;
+  tier?: Tier;
+  sector: string;
+  country: string;
+  registerId?: string;
+  registerUrl?: string;
+  category?: string;
+  budgetBand?: string | null;
+  financialYear?: string | null;
+  registeredSince?: string | null;
+  fakeManifestId?: string;
+  contrast?: ContrastEntry[];
   snapshotDate: string;
 }
 
@@ -47,36 +52,11 @@ export const HINT_COST = 25;
 export const STREAK_STEP = 25;
 export const STREAK_CAP = 150;
 export const LIVES = 3;
-export const RAMP_STEP = 5;
 export const DEADLINE_SECONDS = 10;
+export const MAX_KIND_RUN = 3;
 
-export function rampStage(correctCount: number): number {
-  return Math.min(Math.floor(correctCount / RAMP_STEP), 3);
-}
-
-export function tierMixForStage(stage: number): { tier: Tier; weight: number }[] {
-  if (stage <= 0) return [{ tier: 1, weight: 1 }];
-  if (stage === 1) return [{ tier: 1, weight: 0.35 }, { tier: 2, weight: 0.65 }];
-  if (stage === 2) return [{ tier: 2, weight: 0.55 }, { tier: 3, weight: 0.45 }];
-  return [{ tier: 2, weight: 0.2 }, { tier: 3, weight: 0.8 }];
-}
-
-export interface RunQuestion {
-  question: Question;
-  options: string[];
-  correctIndex: number;
-}
-
-export interface RunState {
-  seed: number;
-  mode: 'classic' | 'deadline';
-  order: RunQuestion[];
-  index: number;
-  score: number;
-  streak: number;
-  bestStreak: number;
-  lives: number;
-  answered: { question: Question; correct: boolean }[];
+export function scoreFor(streak: number): number {
+  return CORRECT_BASE + Math.min(STREAK_STEP * Math.max(0, streak - 1), STREAK_CAP);
 }
 
 export function shuffle<T>(arr: T[], rng: () => number): T[] {
@@ -88,50 +68,103 @@ export function shuffle<T>(arr: T[], rng: () => number): T[] {
   return a;
 }
 
+export interface RunQuestion {
+  question: Question;
+}
+
+export interface RunState {
+  seed: number;
+  mode: 'classic' | 'deadline';
+  pro: boolean;
+  order: RunQuestion[];
+  index: number;
+  score: number;
+  streak: number;
+  bestStreak: number;
+  lives: number;
+  answered: { question: Question; correct: boolean }[];
+}
+
+// Merge the real and fake queues so that the run draws exactly 50/50 and
+// never more than MAX_KIND_RUN of the same kind in a row.
+//
+// The kind pattern is scheduled UP FRONT as strictly alternating blocks
+// (R-block, F-block, R-block, …), with both kinds partitioned into the same
+// number of blocks. Same-kind blocks are therefore never adjacent, so the
+// cap holds structurally — a naive greedy merge can strand itself (empty
+// queue popped after a full same-kind run) or chain tail blocks into long
+// runs. When the ratio is unschedulable under the cap (one kind outnumbering
+// the other beyond 3:1), the minority is spread as breakers and the cap is
+// best-effort — this never happens in the game, which always draws 10+10.
+function partitionIntoBlocks(total: number, blocks: number, rng: () => number): number[] {
+  const parts: number[] = [];
+  let remaining = total;
+  for (let i = 0; i < blocks; i++) {
+    const left = blocks - i - 1;
+    const lo = Math.max(1, remaining - MAX_KIND_RUN * left);
+    const hi = Math.min(MAX_KIND_RUN, remaining - left);
+    const size = lo + Math.floor(rng() * (hi - lo + 1));
+    parts.push(size);
+    remaining -= size;
+  }
+  return parts;
+}
+
+export function balancedInterleave(reals: Question[], fakes: Question[], rng: () => number): Question[] {
+  const out: Question[] = [];
+  const nR = reals.length;
+  const nF = fakes.length;
+  if (!nR && !nF) return out;
+
+  const kMin = Math.max(Math.ceil(nR / MAX_KIND_RUN), Math.ceil(nF / MAX_KIND_RUN), 1);
+  const kMax = Math.min(nR, nF) || 0;
+  if (kMax === 0 || kMin > kMax) {
+    // Unschedulable or one-sided: spread the minority as breakers, then the rest.
+    const minor = nR < nF ? reals : fakes;
+    const major = nR < nF ? fakes : reals;
+    while (minor.length && major.length >= MAX_KIND_RUN) {
+      for (let i = 0; i < MAX_KIND_RUN && major.length; i++) out.push(major.pop()!);
+      out.push(minor.pop()!);
+    }
+    while (major.length) out.push(major.pop()!);
+    while (minor.length) out.push(minor.pop()!);
+    return out;
+  }
+
+  const blocks = kMin + Math.floor(rng() * (kMax - kMin + 1));
+  const rParts = partitionIntoBlocks(nR, blocks, rng);
+  const fParts = partitionIntoBlocks(nF, blocks, rng);
+  const realFirst = rng() < 0.5;
+  for (let i = 0; i < blocks; i++) {
+    const take = (queue: Question[], count: number) => {
+      for (let j = 0; j < count; j++) out.push(queue.pop()!);
+    };
+    if (realFirst) {
+      take(reals, rParts[i]);
+      take(fakes, fParts[i]);
+    } else {
+      take(fakes, fParts[i]);
+      take(reals, rParts[i]);
+    }
+  }
+  return out;
+}
+
 export function pickQuestionOrder(seed: number, pool: Question[]): RunQuestion[] {
   const rng = mulberry32(seed);
-  const remaining = { 1: shuffle(pool.filter((q) => q.tier === 1), rng), 2: shuffle(pool.filter((q) => q.tier === 2), rng), 3: shuffle(pool.filter((q) => q.tier === 3), rng) };
-  const order: RunQuestion[] = [];
-  let correctCount = 0;
-  const take = (tier: Tier): Question | null => {
-    const q = remaining[tier].pop();
-    if (q) return q;
-    for (const t of [tier, 1, 2, 3] as Tier[]) {
-      const alt = remaining[t].pop();
-      if (alt) return alt;
-    }
-    return null;
-  };
-  for (let i = 0; i < QUESTIONS_PER_RUN; i++) {
-    const stage = rampStage(correctCount);
-    const mix = tierMixForStage(stage);
-    const roll = rng();
-    let acc = 0;
-    let chosenTier: Tier = mix[mix.length - 1].tier;
-    for (const m of mix) {
-      acc += m.weight;
-      if (roll <= acc) {
-        chosenTier = m.tier;
-        break;
-      }
-    }
-    const q = take(chosenTier);
-    if (!q) break;
-    const options = shuffle([q.correctName, ...q.distractors], rng);
-    order.push({ question: q, options, correctIndex: options.indexOf(q.correctName) });
-    correctCount++;
-  }
-  return order;
+  const perKind = Math.floor(QUESTIONS_PER_RUN / 2);
+  const shuffled = shuffle(pool, rng);
+  const reals = shuffled.filter((q) => q.answer === 'real');
+  const fakes = shuffled.filter((q) => q.answer === 'fake');
+  const order = balancedInterleave(reals.slice(0, perKind), fakes.slice(0, perKind), rng);
+  return order.map((question) => ({ question }));
 }
 
-export function scoreFor(streak: number): number {
-  return CORRECT_BASE + Math.min(STREAK_STEP * Math.max(0, streak - 1), STREAK_CAP);
-}
-
-export function startRun(seed: number, mode: 'classic' | 'deadline', pool: Question[]): RunState {
+export function startRun(seed: number, mode: 'classic' | 'deadline', pro: boolean, pool: Question[]): RunState {
   return {
     seed,
     mode,
+    pro,
     order: pickQuestionOrder(seed, pool),
     index: 0,
     score: 0,
@@ -149,9 +182,9 @@ export interface AnswerResult {
   runOver: boolean;
 }
 
-export function answer(state: RunState, optionIndex: number): AnswerResult {
+export function answer(state: RunState, choice: Answer): AnswerResult {
   const rq = state.order[state.index];
-  const correct = optionIndex === rq.correctIndex;
+  const correct = choice === rq.question.answer;
   const next: RunState = { ...state, answered: [...state.answered], index: state.index + 1 };
   let gained = 0;
   if (correct) {
@@ -167,11 +200,26 @@ export function answer(state: RunState, optionIndex: number): AnswerResult {
   return { state: next, correct, gained, runOver: next.lives <= 0 || next.index >= next.order.length };
 }
 
-export function tierBreakdown(state: RunState): Record<Tier, { correct: number; total: number }> {
-  const out: Record<Tier, { correct: number; total: number }> = { 1: { correct: 0, total: 0 }, 2: { correct: 0, total: 0 }, 3: { correct: 0, total: 0 } };
+export function kindBreakdown(state: RunState): Record<Answer, { correct: number; total: number }> {
+  const out: Record<Answer, { correct: number; total: number }> = { real: { correct: 0, total: 0 }, fake: { correct: 0, total: 0 } };
   for (const a of state.answered) {
-    out[a.question.tier].total += 1;
-    if (a.correct) out[a.question.tier].correct += 1;
+    out[a.question.answer].total += 1;
+    if (a.correct) out[a.question.answer].correct += 1;
   }
   return out;
+}
+
+export function maxKindRunInOrder(order: RunQuestion[]): number {
+  let max = 0;
+  let run = 0;
+  let last: Answer | null = null;
+  for (const rq of order) {
+    if (rq.question.answer === last) run++;
+    else {
+      last = rq.question.answer;
+      run = 1;
+    }
+    max = Math.max(max, run);
+  }
+  return max;
 }

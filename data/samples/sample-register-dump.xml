@@ -1,0 +1,828 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<ListOfIRPublicDetail xmlns="http://intragate.ec.europa.eu/transparencyregister/odp">
+  <metaData xmlns="">
+    <exportDate>2025-06-22T20:00:00.000+00:00</exportDate>
+    <numberOfIR>6</numberOfIR>
+  </metaData>
+  <resultList xmlns="">
+    <interestRepresentative><identificationCode>880143435725-46</identificationCode>
+      <registrationDate>2019-08-28T09:51:42.605+00:00</registrationDate>
+      <lastUpdateDate>2025-01-30T11:32:42.804+00:00</lastUpdateDate>
+      <name>
+        <originalName>Asociación Mediterránea de Peritos de las Tecnologías de la Información y la Comunicación</originalName>
+      </name>
+      <acronym>ASPERTIC</acronym>
+      <entityForm>Asociación (sin ánimo de lucro)</entityForm>
+      <webSiteURL>http://aspertic.org/</webSiteURL>
+      <registrationCategory>Trade unions and professional associations</registrationCategory>
+      <headOffice>
+        <address>Plaza del Sol núm. 20 bajos</address>
+        <postCode>08012</postCode>
+        <city>Barcelona</city>
+        <country>SPAIN</country>
+        <phone>
+          <indicPhone>34</indicPhone>
+          <phoneNumber>931600160</phoneNumber>
+        </phone>
+      </headOffice>
+      <EUOffice>
+        <address>Plaza del Sol núm. 20 bajos</address>
+        <postCode>08012</postCode>
+        <city>Barcelona</city>
+        <country>SPAIN</country>
+        <phone>
+          <indicPhone>34</indicPhone>
+          <phoneNumber>931600160</phoneNumber>
+        </phone>
+      </EUOffice>
+      <goals>ASPERTIC is a Non-profit association that works towards a better justice system, a better use of technology and safeguarding privacy at national and European level. Members of the association are experts with a broad experience with ICTs (Information and communications technology), including copper pair technologies, robotics, biotechnology, and cybersecurity. As part of the association, members provide expert evidence before Courts and legislative bodies and at conferences, as well as training on their particular area of expertise.</goals>
+      <levelsOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>european</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>national</levelOfInterest>
+        </levelOfInterest>
+      </levelsOfInterest>
+      <EULegislativeProposals>In the exercise of our association’s goal to work towards a better justice system, we pay particular attention to the following:&#xd;
+-	DIRECTIVE (EU) 2019/1158 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 20 June 2019 on work-life balance for parents and carers and repealing Council Directive 2010/18/EU&#xd;
+-	DIRECTIVE 2006/54/EC OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 5 July 2006 on the implementation of the principle of equal opportunities and equal treatment of men and women in matters of employment and occupation (recast)&#xd;
+-	Council Directive 1999/70/EC of 28 June 1999 concerning the framework agreement on fixed-term work concluded by ETUC, UNICE and CEE&#xd;
+-	European Charter of Fundamental Rights&#xd;
+-	Proposal for a DIRECTIVE OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL on the protection of persons reporting on breaches of Union law&#xd;
+&#xd;
+In the exercise of our association’s goal to work towards a better use of technology and safeguarding privacy, we pay particular attention to the following:&#xd;
+-	Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation)&#xd;
+-	The EU Cybersecurity Act&#xd;
+&#xd;
+The association is awaiting selection to be a member of the STAKEHOLDER CYBERSECURITY CERTIFICATION GROUP of the European Commission.</EULegislativeProposals>
+      <communicationActivities>Members of the association act as expert speakers at congresses and panel discussions on several topics related to the goals of the association, including some bodies of the European Union. &#xd;
+The association also provides expert technical and legal advice to Members of the European Parliament.&#xd;
+Aspertic provided advice in relation to the directive on the protection of whistleblowers.</communicationActivities>
+      <interOrUnofficalGroupings>Anti-corruption,Artificial intelligence and digital</interOrUnofficalGroupings>
+      <members>
+        <members100Percent>1</members100Percent>
+        <members50Percent>3</members50Percent>
+        <members>4.0</members>
+        <membersFTE>2.5</membersFTE>
+        <infoMembers>Oficina abierta en Bruselas con una persona de contacto designada por la asociación.&#xd;
+&#xd;
+El resto de las personas son activistas en las diversas especialidades de la tecnología y el derecho que dedican parte de su tiempo a la asociación como voluntarios y que participarán en actos de ASPERTIC como expertos en sus respectivos campos.&#xd;
+&#xd;
+Esto ya ha sido así anteriormente al COVID.</infoMembers>
+      </members>
+      <EPAccreditedNumber>0</EPAccreditedNumber>
+      <interests>
+        <interest>
+          <name>Borders and security</name>
+        </interest>
+        <interest>
+          <name>Business and industry</name>
+        </interest>
+        <interest>
+          <name>Communication</name>
+        </interest>
+        <interest>
+          <name>Digital economy and society</name>
+        </interest>
+        <interest>
+          <name>Foreign affairs and security policy</name>
+        </interest>
+        <interest>
+          <name>Humanitarian aid and civil protection</name>
+        </interest>
+        <interest>
+          <name>Justice and fundamental rights</name>
+        </interest>
+        <interest>
+          <name>Research and innovation</name>
+        </interest>
+      </interests>
+      <structure type="Structure">
+        <isMemberOf>Members of our association are individuals who are experts in their areas and not organisations. However, we have signed agreements with the previously mentioned associations and we often collaborate with the following: capa8, Egis, Cesoc, Advertia. https://aspertic.org/en/aspertic/organitzacio/</isMemberOf>
+        <organisationMembers>ASPERTIC has signed agreements with important organisations, authorities and bodies such as the International Criminal Bar (http://www.bpi-icb.com/en/), the Council of Catalan Bar Associations (https://www.cicac.cat/), CIAE-COPYME (http://www.copyme.es/), and the Association of Catalan Municipalities (https://www.acm.cat/).&#xd;
+Please find below links to articles about these agreements:&#xd;
+- https://espacioseuropeos.com/2017/11/la-asociacion-catalana-municipios-la-asociacion-mediterranea-peritos-las-tic-aspertic-firman-acuerdo-la-potenciacion-la-seguridad-interna-ciber-seguridad-los-muni/&#xd;
+- http://www.autonomos-ciae.es/asociaciones/</organisationMembers>
+      </structure>
+      <interestRepresented>Promotes their own interests or the collective interests of their members</interestRepresented>
+      <financialData>
+        <newOrganisation>false</newOrganisation>
+        <closedYear type="ClosedYearIntermediaryFinancialInformation">
+          <startDate>2023-01-01</startDate>
+          <endDate>2023-12-01</endDate>
+          <intermediaries/>
+          <costs type="CostRange" currency="€">
+            <range>
+              <max>10000</max>
+            </range>
+          </costs>
+          <grants/>
+        </closedYear>
+        <currentYear type="CurrentYearIntermediaryFinancialInformation">
+          <intermediaries/>
+          <grants/>
+        </currentYear>
+        <complementaryInformation>ASPERTIC's work is carried out for the most part by volunteers. The office is provided by a member of the association and the only fixed expenses are travels and meals.</complementaryInformation>
+      </financialData>
+    </interestRepresentative>
+    <interestRepresentative><identificationCode>028362550210-63</identificationCode>
+      <registrationDate>2023-06-07T11:43:44.057+00:00</registrationDate>
+      <lastUpdateDate>2025-06-02T15:13:38.448+00:00</lastUpdateDate>
+      <name>
+        <originalName>Bundesverband Energiespeicher Systeme e. V.</originalName>
+      </name>
+      <acronym>BVES e. V.</acronym>
+      <entityForm>e. V. eingetragener Verein</entityForm>
+      <webSiteURL>www.bves.de</webSiteURL>
+      <registrationCategory>Trade and business associations</registrationCategory>
+      <headOffice>
+        <address>Oranienburger Straße 15BVES e. V.</address>
+        <postCode>10178</postCode>
+        <city>Berlin</city>
+        <country>GERMANY</country>
+        <phone>
+          <indicPhone>49</indicPhone>
+          <phoneNumber>3054610630</phoneNumber>
+        </phone>
+      </headOffice>
+      <EUOffice>
+        <address>Oranienburger Straße 15BVES e. V.</address>
+        <postCode>10178</postCode>
+        <city>Berlin</city>
+        <country>GERMANY</country>
+        <phone>
+          <indicPhone>49</indicPhone>
+          <phoneNumber>3054610630</phoneNumber>
+        </phone>
+      </EUOffice>
+      <goals>Wirtschaftsverband Bereich Energiespeicher - Technologien und Anwendungen&#xd;
+Interessenvertretung der Energiespeicherbranche gegenüber Regierung, Politik, Öffentlichkeit und Verwaltung auf deutscher und europäischer Ebene</goals>
+      <levelsOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>national</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>global</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>european</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>sub-national</levelOfInterest>
+        </levelOfInterest>
+      </levelsOfInterest>
+      <EULegislativeProposals>Energiemarkt Design und Flexibilitätsmärkte
+EU Elektrizitätsbinnenmarkt Richtlinie
+Erneuerbare Energien Richtlinie
+Zukünftiges Energiemarkt Design
+Zukünftiges Strommarkt Design
+Dekarbonisierungsstrategie Industrie</EULegislativeProposals>
+      <communicationActivities>- Organisation und Teilnahme an Fachpolitischen Veranstaltungen
+- Übergabe und Diskussion von Positionspapieren
+- Teilnahme an Gremiensitzungen EU-Parlament
+- Teilnahme an Konsultationen, Anhörungen
+- Fachgespräche mit Abgeordneten, EU-Kommission sowie Mitarbeitern</communicationActivities>
+      <interOrUnofficalGroupings>Attracting Investment to Ensure a Competitive and Sustainable European Union</interOrUnofficalGroupings>
+      <members>
+        <members25Percent>2</members25Percent>
+        <members10Percent>1</members10Percent>
+        <members>3.0</members>
+        <membersFTE>0.6000000238418579</membersFTE>
+        <infoMembers> </infoMembers>
+      </members>
+      <EPAccreditedNumber>0</EPAccreditedNumber>
+      <interests>
+        <interest>
+          <name>Business and industry</name>
+        </interest>
+        <interest>
+          <name>Climate action</name>
+        </interest>
+        <interest>
+          <name>Competition</name>
+        </interest>
+        <interest>
+          <name>Energy</name>
+        </interest>
+        <interest>
+          <name>Research and innovation</name>
+        </interest>
+        <interest>
+          <name>Single market</name>
+        </interest>
+        <interest>
+          <name>Trans-European Networks</name>
+        </interest>
+        <interest>
+          <name>Transport</name>
+        </interest>
+      </interests>
+      <structure type="Structure">
+        <isMemberOf>www.bves.de</isMemberOf>
+        <organisationMembers>Open District HUB e. V.
+Smart Grids-Plattform Baden-Württemberg e. V. 
+Solar Cluster Baden-Württemberg e. V.</organisationMembers>
+      </structure>
+      <interestRepresented>Promotes their own interests or the collective interests of their members</interestRepresented>
+      <financialData>
+        <newOrganisation>false</newOrganisation>
+        <closedYear type="ClosedYearIntermediaryFinancialInformation">
+          <startDate>2024-01-01</startDate>
+          <endDate>2024-12-01</endDate>
+          <intermediaries/>
+          <costs type="CostRange" currency="€">
+            <range>
+              <min>25000</min>
+              <max>49999</max>
+            </range>
+          </costs>
+          <grants/>
+        </closedYear>
+        <currentYear type="CurrentYearIntermediaryFinancialInformation">
+          <intermediaries/>
+          <grants/>
+        </currentYear>
+      </financialData>
+    </interestRepresentative>
+    <interestRepresentative><identificationCode>298887016981-26</identificationCode>
+      <registrationDate>2015-04-16T08:42:35.503+00:00</registrationDate>
+      <lastUpdateDate>2025-02-09T09:46:32.195+00:00</lastUpdateDate>
+      <name>
+        <originalName>Broadcast Networks Europe</originalName>
+      </name>
+      <acronym>BNE</acronym>
+      <entityForm>AISBL</entityForm>
+      <webSiteURL>http://www.broadcast-networks.eu</webSiteURL>
+      <registrationCategory>Trade and business associations</registrationCategory>
+      <headOffice>
+        <address>Rue du Luxembourg 22-24</address>
+        <postCode>1000</postCode>
+        <city>Brussels</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>32</indicPhone>
+          <phoneNumber>2 2131300</phoneNumber>
+        </phone>
+      </headOffice>
+      <EUOffice>
+        <address>Rue du Luxembourg 22-24</address>
+        <postCode>1000</postCode>
+        <city>Brussels</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>32</indicPhone>
+          <phoneNumber>2 2131300</phoneNumber>
+        </phone>
+      </EUOffice>
+      <goals>¤ Representing the interests of Terrestrial Broadcast Network Operators with regard to policy developments and regulatory intervention being undertaken by European Institutions and other organisations and stakeholders.
+¤To take necessary actions to ensure, in each country where the Association has Members, long term availability of adequate spectrum for current and future developments of the Terrestrial Broadcast platforms. 
+¤ Providing a forum for information exchange and cooperation on topics of common interest between Members to ensure that the Broadcast Network Operator sector remains attractive to the market over time.
+¤Sustaining and nurturing the long term market opportunity for the distribution of content and data via Terrestrial Broadcast Networks.
+¤BNE has 17 members operating in 19 European countries: Austria, Belgium, Croatia, Czech Republic, Estonia, Finland, France, Germany, Greece, Ireland, Italy, Netherlands, Poland, Romania, Serbia, Slovakia, Spain, UK and Sweden.</goals>
+      <levelsOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>global</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>sub-national</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>european</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>national</levelOfInterest>
+        </levelOfInterest>
+      </levelsOfInterest>
+      <EULegislativeProposals>European Digital Agenda&#xd;
+The new Communications Code&#xd;
+Telecommunications Single Market&#xd;
+Radio Spectrum Policy Programme (RSPP)&#xd;
+AVMS Directive&#xd;
+Decisions on the use of the 470-694 MHz band&#xd;
+RSPG Policy Activities&#xd;
+Digital Sevices Act&#xd;
+Green Deal</EULegislativeProposals>
+      <communicationActivities>- Active participation in most EC public hearings and events relating to the above programmes&#xd;
+- Responses to Public Consultations&#xd;
+- Spectrum management related events public and private&#xd;
+- Meetings with EU Officials and Members of the European Parliament &#xd;
+- WEB-site / Newsroom http://www.broadcast-networks.eu &#xd;
+- Wider Spectrum Group http://widerspectrum.org</communicationActivities>
+      <interOrUnofficalGroupings>N/A</interOrUnofficalGroupings>
+      <members>
+        <members75Percent>1</members75Percent>
+        <members50Percent>1</members50Percent>
+        <members25Percent>5</members25Percent>
+        <members10Percent>5</members10Percent>
+        <members>12.0</members>
+        <membersFTE>3.0</membersFTE>
+        <infoMembers>BNE is a not for profit trade organisation representing the interests of its members. BNE is financed solely by membership fees paid by its 17 members (operating in 19 European countries). BNE has no direct employees. General administration is contracted to an association management company (currently DGA in Brussels). The Secretary General is responsible for general management of the organisation under a consultancy contract. All other ongoing activities of the association in the Policy Working Group, the Communications Working Group and the Technical Development Group, including travel and participating in meetings and preparation of consultation responses, reports and presentations, etc, are performed by staff employed by BNE member companies at no direct cost for BNE. The contribution from BNE members is significant both in time and effort, as part of their membership in BNE. This is a common way to operate for organisations similar to BNE.</infoMembers>
+      </members>
+      <EPAccreditedNumber>0</EPAccreditedNumber>
+      <interests>
+        <interest>
+          <name>Communication</name>
+        </interest>
+        <interest>
+          <name>Competition</name>
+        </interest>
+        <interest>
+          <name>Consumers</name>
+        </interest>
+        <interest>
+          <name>Culture</name>
+        </interest>
+        <interest>
+          <name>Culture and media</name>
+        </interest>
+        <interest>
+          <name>Digital economy and society</name>
+        </interest>
+        <interest>
+          <name>Employment and social affairs</name>
+        </interest>
+        <interest>
+          <name>Energy</name>
+        </interest>
+        <interest>
+          <name>Environment</name>
+        </interest>
+        <interest>
+          <name>Regional policy</name>
+        </interest>
+        <interest>
+          <name>Research and innovation</name>
+        </interest>
+        <interest>
+          <name>Single market</name>
+        </interest>
+        <interest>
+          <name>Trans-European Networks</name>
+        </interest>
+      </interests>
+      <structure type="Structure">
+        <isMemberOf>See: www.broadcast-networks.eu for list of members in BNE
+BNE also hosts the Wider Spectrum Group (WSG) - http:widerspectrum.org</isMemberOf>
+        <organisationMembers>ITU - R Internationl Telecommunications Union, Radiocommunications Sector
+CEPT/ECC - European Communications Council
+DVB - Digital Video Broadcasting standardisation body, various working groups
+WSG -Wider Spectrum Group
+EBU - European Broadcasting Union, various working groups
+5G-MAG - 5G Media Action Group
+ETSI/3GPP - Standardisation of Mobile services </organisationMembers>
+      </structure>
+      <interestRepresented>Promotes their own interests or the collective interests of their members</interestRepresented>
+      <financialData>
+        <newOrganisation>false</newOrganisation>
+        <closedYear type="ClosedYearIntermediaryFinancialInformation">
+          <startDate>2023-01-01</startDate>
+          <endDate>2023-12-01</endDate>
+          <intermediaries>
+            <intermediary>
+              <name>Dentons Global Advisors Europe sa</name>
+              <representationCosts type="CostRange" currency="€">
+                <range>
+                  <min>50000</min>
+                  <max>99999</max>
+                </range>
+              </representationCosts>
+            </intermediary>
+          </intermediaries>
+          <costs type="CostRange" currency="€">
+            <range>
+              <min>200000</min>
+              <max>299999</max>
+            </range>
+          </costs>
+          <grants/>
+        </closedYear>
+        <currentYear type="CurrentYearIntermediaryFinancialInformation">
+          <intermediaries>
+            <intermediary>
+              <name>Dentons Global Advisors Europe sa</name>
+            </intermediary>
+          </intermediaries>
+          <grants/>
+        </currentYear>
+      </financialData>
+    </interestRepresentative>
+    <interestRepresentative><identificationCode>299862592394-25</identificationCode>
+      <registrationDate>2024-06-24T13:11:11.650+00:00</registrationDate>
+      <name>
+        <originalName>European Confederation of Care Home Organisations</originalName>
+      </name>
+      <acronym>E.C.H.O.</acronym>
+      <entityForm>AISBL</entityForm>
+      <webSiteURL>www.echo-eu.com</webSiteURL>
+      <registrationCategory>Trade and business associations</registrationCategory>
+      <headOffice>
+        <address>Selsaetenstraat 50b </address>
+        <postCode>2160</postCode>
+        <city>Wommelgem</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>39</indicPhone>
+          <phoneNumber>051334546</phoneNumber>
+        </phone>
+      </headOffice>
+      <EUOffice>
+        <address>Selsaetenstraat 50b </address>
+        <postCode>2160</postCode>
+        <city>Wommelgem</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>39</indicPhone>
+          <phoneNumber>051334546</phoneNumber>
+        </phone>
+      </EUOffice>
+      <goals>ECHO aims to seek an adequate interpretation in order to draw attention at European level to the health and social sector and to try to have a say in decision-making processes regarding health and social issues. 
+Our goal is to strengthen national representative organizations of private care for the elderly.
+This can be achieved by sharing insights based on studies carried out in collaboration with European institutions and the organization of international events and workshops.
+Echo promotes cooperation between stakeholders at all levels, shares best practices, supports members’ activities, and organizes international events and workshops.
+</goals>
+      <levelsOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>european</levelOfInterest>
+        </levelOfInterest>
+      </levelsOfInterest>
+      <EULegislativeProposals>COUNCIL RECOMMENDATION of 8 December 2022 on Access to affordable high-quality long-term care
+(2022/C 476/01)
+
+</EULegislativeProposals>
+      <communicationActivities>In October 2023 we met in video conference the Team Leader for Long-term care at the European Commission. 
+She presents us a document regarding the European Care Strategy and the Council Recommendation on access to affordable high-quality LTC.
+After this meeting ECHO decides to draft a position paper which aims to describe the main issues experiencing in the social helathcare sector, the objective and challenges of our Confederation.</communicationActivities>
+      <interOrUnofficalGroupings>N/A</interOrUnofficalGroupings>
+      <members>
+        <members75Percent>1</members75Percent>
+        <members50Percent>1</members50Percent>
+        <members25Percent>1</members25Percent>
+        <members>3.0</members>
+        <membersFTE>1.5</membersFTE>
+        <infoMembers> </infoMembers>
+      </members>
+      <EPAccreditedNumber>0</EPAccreditedNumber>
+      <interests>
+        <interest>
+          <name>Digital economy and society</name>
+        </interest>
+        <interest>
+          <name>Education and training</name>
+        </interest>
+        <interest>
+          <name>Employment and social affairs</name>
+        </interest>
+        <interest>
+          <name>Migration and asylum</name>
+        </interest>
+        <interest>
+          <name>Public health</name>
+        </interest>
+        <interest>
+          <name>Research and innovation</name>
+        </interest>
+      </interests>
+      <structure type="Structure">
+        <isMemberOf>ANASTE 
+BPA 
+FED 
+ORELIA Group 
+PEMFI 
+SYNERPA
+TESO</isMemberOf>
+        <organisationMembers>HFE Health First Europe https://healthfirsteurope.eu/
+EU Health Coalition https://www.euhealthcoalition.eu/ 
+</organisationMembers>
+      </structure>
+      <interestRepresented>Promotes their own interests or the collective interests of their members</interestRepresented>
+      <financialData>
+        <newOrganisation>false</newOrganisation>
+        <closedYear type="ClosedYearIntermediaryFinancialInformation">
+          <startDate>2023-01-01</startDate>
+          <endDate>2023-12-01</endDate>
+          <intermediaries/>
+          <costs type="CostRange" currency="€">
+            <range>
+              <min>10000</min>
+              <max>24999</max>
+            </range>
+          </costs>
+          <grants/>
+        </closedYear>
+        <currentYear type="CurrentYearIntermediaryFinancialInformation">
+          <intermediaries/>
+          <grants/>
+        </currentYear>
+      </financialData>
+    </interestRepresentative>
+    <interestRepresentative><identificationCode>260483415852-40</identificationCode>
+      <registrationDate>2015-02-02T07:46:48.232+00:00</registrationDate>
+      <lastUpdateDate>2025-01-23T10:20:01.699+00:00</lastUpdateDate>
+      <name>
+        <originalName>European Sustainable Phosphorus Platform</originalName>
+      </name>
+      <acronym>ESPP</acronym>
+      <entityForm>ASBL</entityForm>
+      <webSiteURL>http://www.phosphorusplatform.eu/</webSiteURL>
+      <registrationCategory>Non-governmental organisations, platforms and networks and similar</registrationCategory>
+      <headOffice>
+        <address>67 rue de Trèves</address>
+        <postCode>1040</postCode>
+        <city>Bruxelles</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>32</indicPhone>
+          <phoneNumber>478170360</phoneNumber>
+        </phone>
+      </headOffice>
+      <EUOffice>
+        <address>67 rue de Trèves</address>
+        <postCode>1040</postCode>
+        <city>Bruxelles</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>32</indicPhone>
+          <phoneNumber>478170360</phoneNumber>
+        </phone>
+      </EUOffice>
+      <goals>ESPP’s objectives are to promote, facilitate, contribute to and/or implement phosphorus sustainability and nutrient recycling in Europe.&#xd;
+These objectives include in particular, but not exclusively, addressing the following issues:&#xd;
+- phosphorus as a non-renewable and critical resource for agriculture (food supply) and industry in Europe&#xd;
+- sustainable phosphate rock supply, mining and processing, including industrial applications&#xd;
+- nutrient re-use, recovery and recycling in synergy with other nutrients/minerals and carbon/energy&#xd;
+- phosphorus use effectiveness and efficiency in agriculture (in crop and animal production) and the in the bio-economy (bio-energies and bio-materials production …)&#xd;
+- sustainability and safety of the food chain, from farm-to-fork</goals>
+      <levelsOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>european</levelOfInterest>
+        </levelOfInterest>
+      </levelsOfInterest>
+      <EULegislativeProposals>Circular Economy Act - Integrated Nutrient Management Action Plan (INMAP) - Fertilising Products Regulation - Critical Raw Materials - Circular Economy - Standards for secondary raw materials - Agronomic use of recycled nutrients - Nitrates Directive - Industrial Emissions Directive (BAT BREFs) - Taxonomy - Biorefineries - Animal By-Products Regulations - Algae Initiative - Urban Waste Water Treatment Directive - Groundwater Directive - Sewage sludge Directive - Water Framework Directive - (End-of-Waste) - Agriculture - Environment -  Health - International policies - Research &amp; Technology policies - Contaminants (inc pharmaceuticals) in sewage sludge biosolids and in manure - Processed manure - Aquaculture nutrient recycling - Algae </EULegislativeProposals>
+      <EUSupportedForumsAndPlatforms>Expert Group on the exchange of information on Best Available Techniques related to industrial emissions (IED Article 13 Forum)#E02611#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=2611 #MEMBER #C#IndustryCommission expert group on Fertilising Products #E01320#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=1320 #OBSERVER #C#Professionals</EUSupportedForumsAndPlatforms>
+      <communicationActivities>SCOPE Newsletter - European Sustainable Phosphorus Conference ESPC -  ESPP eNews - Summit of the Organic &amp; Organo-Mineral Fertiliser Industries in Europe SOFIE - PERM European Phosphorus Research Meeting - NERM European Nutrient Recycling Meeting</communicationActivities>
+      <interOrUnofficalGroupings>N/A</interOrUnofficalGroupings>
+      <members>
+        <members100Percent>1</members100Percent>
+        <members50Percent>1</members50Percent>
+        <members>2.0</members>
+        <membersFTE>1.5</membersFTE>
+        <infoMembers>Contribution of représentatives of Platform member companies and organisations in Board, General Assembly, working and action groups</infoMembers>
+      </members>
+      <EPAccreditedNumber>1</EPAccreditedNumber>
+      <interests>
+        <interest>
+          <name>Agriculture and rural development</name>
+        </interest>
+        <interest>
+          <name>Business and industry</name>
+        </interest>
+        <interest>
+          <name>Environment</name>
+        </interest>
+        <interest>
+          <name>Food safety</name>
+        </interest>
+        <interest>
+          <name>Public health</name>
+        </interest>
+        <interest>
+          <name>Research and innovation</name>
+        </interest>
+        <interest>
+          <name>Taxation</name>
+        </interest>
+      </interests>
+      <structure type="Structure">
+        <isMemberOf>www.phosphorusplatform.eu</isMemberOf>
+        <organisationMembers>partnership with Global phosphorus / nutrient networks: UNEP-GPNM (global), SPA (North America)</organisationMembers>
+      </structure>
+      <interestRepresented>Does not represent commercial interests</interestRepresented>
+      <financialData>
+        <newOrganisation>false</newOrganisation>
+        <closedYear type="ClosedYearNGOFinancialInformation">
+          <startDate>2023-01-01</startDate>
+          <endDate>2023-12-01</endDate>
+          <fundingSources>
+            <fundingSource>
+              <source>Member's contributions</source>
+            </fundingSource>
+          </fundingSources>
+          <contributions/>
+          <totalBudget type="AbsoluteCost" currency="€">
+            <absoluteCost>283876</absoluteCost>
+          </totalBudget>
+          <grants/>
+        </closedYear>
+        <currentYear type="CurrentYearNGOFinancialInformation">
+          <grants/>
+        </currentYear>
+        <complementaryInformation>Income is 100% from membership fees. Members are companies, research institutes and research projects (including EU-funded project), cities and regions, national nutrient platforms.</complementaryInformation>
+      </financialData>
+    </interestRepresentative>
+    <interestRepresentative><identificationCode>58744833263-19</identificationCode>
+      <registrationDate>2010-02-22T21:36:53.878+00:00</registrationDate>
+      <lastUpdateDate>2025-02-12T08:10:27.730+00:00</lastUpdateDate>
+      <name>
+        <originalName>Transport and Environment (European Federation for Transport and Environment)</originalName>
+      </name>
+      <acronym>T&amp;E</acronym>
+      <entityForm>aisbl</entityForm>
+      <webSiteURL>http://www.transportenvironment.org</webSiteURL>
+      <registrationCategory>Non-governmental organisations, platforms and networks and similar</registrationCategory>
+      <headOffice>
+        <address>Square de Meeus, 18</address>
+        <postCode>1050</postCode>
+        <city>Brussels</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>32</indicPhone>
+          <phoneNumber>490 166 827</phoneNumber>
+        </phone>
+      </headOffice>
+      <EUOffice>
+        <address>Square de Meeus, 18</address>
+        <postCode>1050</postCode>
+        <city>Brussels</city>
+        <country>BELGIUM</country>
+        <phone>
+          <indicPhone>32</indicPhone>
+          <phoneNumber>490 166 827</phoneNumber>
+        </phone>
+      </EUOffice>
+      <goals>Transport &amp; Environment's (T&amp;E) vision is a zero-emission mobility system that is affordable and has minimal impacts on our health, climate and environment. We do so via influencing EU and global policies regulating transport activities. We believe  transport policy should minimise harmful impacts on the environment and health, maximise efficiency of resources, including energy and land, and guarantee the safety and sufficient access for all. Established in 1990, T&amp;E represents 63 organisations from 26 countries across Europe, mostly environmental groups and campaigners working for sustainable transport policies at national, regional and local level.  All together our members and supporters represent more than 3.5 million people. Our national work is further supported by our network of five national offices: Italy, Spain, Germany, Poland,  and the UK, and in France.</goals>
+      <levelsOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>european</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>global</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>national</levelOfInterest>
+        </levelOfInterest>
+        <levelOfInterest>
+          <levelOfInterest>sub-national</levelOfInterest>
+        </levelOfInterest>
+      </levelsOfInterest>
+      <EULegislativeProposals>Light-duty and heavy-duty CO2 emission standards (regulation) 
+Light -duty and heavy-duty pollutant emission standards (regulation)
+EU Sustainable battery regulation 
+EU Critical Raw Materials Act and Net Zero Industry Act 
+Alternative Fuels Infrastructure Regulation and Energy Performance of Buildings Directive 
+End-of-Life Vehicles Regulation 
+Weights &amp; Dimensions Directive 
+European Clean Fleets Initiative &amp; Clean Vehicles Directive
+FuelEU Maritime Regulation
+RefuelEU Aviation Regulation
+Aviation Emissions Trading System Directive
+Shipping Emissions Trading System Directive
+Road Transport and Buildings Emissions Trading System Directive
+Effort Sharing Regulation
+Social Climate Fund Regulation
+Renewable Energy Directive, with a focus on transport
+Delegated Act on Renewable Fuels of Non-Biological Origin
+Multimodal Digital Mobility Services initiative
+
+</EULegislativeProposals>
+      <EUSupportedForumsAndPlatforms>Advisory Group on Vehicle Emission Standards (AGVES)#E01295/5#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=100254 #MEMBER #C#IndustryCommercial conditions and infrastructure charges#E03441/2#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=104432 #MEMBER #C#Academia/Research#Civil societyCity access for businesses (Working Group)#E03863/7#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=105157 #MEMBER #C#Civil societyHigh level steering group of the European Innovation Partnership on Raw Materials #E03391#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=3391 #MEMBER #C#Academia/Research#Civil societyWorking Group for Non Road Mobile Machinery (Emission from non road mobile machinery engines)#E01346#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=1346 #MEMBER #C#IndustryEuropean Observatory on Airport Capacity &amp; Quality#E01111#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=1111 #MEMBER #C#Civil societySingle European Railway Area Forum#E03441#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=3441 #MEMBER #C#Academia/Research#Civil societyExpert Group on alternative transport fuels ('the Sustainable Transport Forum')#E03321#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=3321 #MEMBER #C#IndustrySustainable Alternative Power for Shipping- Mid- to Long-Term Solutions for Maritime GHG Emissions Reductions#E02869/5#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=100883 #MEMBER #C#IndustryOn-Board Fuel Consumption and payload Measurement Task Force (OBM-TF)#E01295/1#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=100004 #MEMBER #C#IndustrySustainable Ports sub-group#E03542/1#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=100694 #MEMBER #C#Civil societyCommission Expert group for policy development and implementation of CO2 from road vehicles#E02795#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=2795 #MEMBER #C#Civil societyInnovation Fund Expert Group#E03593#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=3593 #MEMBER #C#Civil societyShip Energy Efficiency#E02869/6#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=100884 #MEMBER #C#IndustryExpert Group on Urban Mobility#E03863#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=3863 #MEMBER #C#Civil societyEuropean Sustainable Shipping Forum (ESSF)#E02869#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=2869 #MEMBER #C#IndustryWorking Group on Motor Vehicles#E01295#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=1295 #MEMBER #C#IndustryWorking Group on the Implementation  of the ETS and MRV Maritime#E02869/10#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=104372 #MEMBER #C#IndustryCommission expert group on climate change policy #E03590#https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&amp;groupID=3590 #MEMBER #C#Civil society</EUSupportedForumsAndPlatforms>
+      <interOrUnofficalGroupings>Urban,Climate change, biodiversity and sustainable development,Green new deal</interOrUnofficalGroupings>
+      <members>
+        <members50Percent>57</members50Percent>
+        <members25Percent>15</members25Percent>
+        <members>72.0</members>
+        <membersFTE>32.25</membersFTE>
+        <infoMembers>72 persons (partially) involved in the activities described under heading 9. Total staff = 117people</infoMembers>
+      </members>
+      <EPAccreditedNumber>22</EPAccreditedNumber>
+      <interests>
+        <interest>
+          <name>Agriculture and rural development</name>
+        </interest>
+        <interest>
+          <name>Business and industry</name>
+        </interest>
+        <interest>
+          <name>Climate action</name>
+        </interest>
+        <interest>
+          <name>Competition</name>
+        </interest>
+        <interest>
+          <name>Economy, finance and the euro</name>
+        </interest>
+        <interest>
+          <name>Energy</name>
+        </interest>
+        <interest>
+          <name>Environment</name>
+        </interest>
+        <interest>
+          <name>International co-operation and development</name>
+        </interest>
+        <interest>
+          <name>Public health</name>
+        </interest>
+        <interest>
+          <name>Regional policy</name>
+        </interest>
+        <interest>
+          <name>Research and innovation</name>
+        </interest>
+        <interest>
+          <name>Single market</name>
+        </interest>
+        <interest>
+          <name>Taxation</name>
+        </interest>
+        <interest>
+          <name>Trade</name>
+        </interest>
+        <interest>
+          <name>Trans-European Networks</name>
+        </interest>
+        <interest>
+          <name>Transport</name>
+        </interest>
+      </interests>
+      <structure type="Structure">
+        <isMemberOf>Our list of members can be found on: http://www.transportenvironment.org/members
+
+Although we are not formally affiliated with them, we regularly collaborate with consultants and consultancy agencies who support us in producing high-quality scientific reports, guide us through legislative processes, and assist with administrative tasks. While they do not represent us, they may occasionally—but rarely—accompany us to meetings with EU representatives to provide technical support. However, they do not act as intermediaries on our behalf. In 2024, this included Silver Ball (Jos Dings) and Better Europe BV (Joost Mulder).
+</isMemberOf>
+        <organisationMembers>We coordinate the International Coalition for Sustainable Aviation (ICSA), which has observer status at the International Civil Aviation Organisation (ICAO) and are members of the Clean Shipping Coalition (CSC), which has observer status at the International Maritime Organisation (IMO).
+
+We are members and hold a seat on the board of ECOS, we hold a seat in the council of Agora Verkehrswende, and are members of the Green 10 group of European environmental NGOs, the European Platform for Electromobility, European Clean Trucking Alliance, the Coalition for Energy Savings and the Electrification Alliance.</organisationMembers>
+      </structure>
+      <interestRepresented>Does not represent commercial interests</interestRepresented>
+      <financialData>
+        <newOrganisation>false</newOrganisation>
+        <closedYear type="ClosedYearNGOFinancialInformation">
+          <startDate>2023-01-01</startDate>
+          <endDate>2023-12-01</endDate>
+          <fundingSources>
+            <fundingSource>
+              <source>Grants</source>
+            </fundingSource>
+            <fundingSource>
+              <source>Public funding</source>
+            </fundingSource>
+            <fundingSource>
+              <source>Member's contributions</source>
+            </fundingSource>
+            <fundingSource>
+              <source>EU funding</source>
+            </fundingSource>
+          </fundingSources>
+          <contributions>
+            <contributor>
+              <name>European Climate Foundation</name>
+              <amount type="AbsoluteCost" currency="€">
+                <absoluteCost>3994732</absoluteCost>
+              </amount>
+            </contributor>
+            <contributor>
+              <name>Schwab Charitable Fund</name>
+              <amount type="AbsoluteCost" currency="€">
+                <absoluteCost>1720061</absoluteCost>
+              </amount>
+            </contributor>
+            <contributor>
+              <name>Climate Imperative Foundation  </name>
+              <amount type="AbsoluteCost" currency="€">
+                <absoluteCost>3572953</absoluteCost>
+              </amount>
+            </contributor>
+          </contributions>
+          <totalBudget type="AbsoluteCost" currency="€">
+            <absoluteCost>15270832</absoluteCost>
+          </totalBudget>
+          <grants>
+            <grant>
+              <source>H2020 - Noise and Emissions Monitoring and radical mitigation</source>
+              <amount type="AbsoluteCost" currency="€">
+                <absoluteCost>42823</absoluteCost>
+              </amount>
+            </grant>
+            <grant>
+              <source>LIFE + Operating Grant</source>
+              <amount type="AbsoluteCost" currency="€">
+                <absoluteCost>700000</absoluteCost>
+              </amount>
+            </grant>
+          </grants>
+        </closedYear>
+        <currentYear type="CurrentYearNGOFinancialInformation">
+          <grants>
+            <grant>
+              <source>LIFE + Operating Grant</source>
+              <amount type="AbsoluteCost" currency="€">
+                <absoluteCost>700000</absoluteCost>
+              </amount>
+            </grant>
+          </grants>
+        </currentYear>
+      </financialData>
+    </interestRepresentative>
+  </resultList>
+</ListOfIRPublicDetail>

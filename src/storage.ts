@@ -1,13 +1,13 @@
-import type { Tier } from './game';
+import type { Answer } from './game';
 
-const KEY = 'lobbly.v1';
+const KEY = 'lobbly.v2';
 
 export interface StoredStats {
   bestScore: number;
   bestStreak: number;
   runs: number;
   learned: string[];
-  tier: Record<Tier, { correct: number; total: number }>;
+  kind: Record<Answer, { correct: number; total: number }>;
 }
 
 const emptyStats = (): StoredStats => ({
@@ -15,7 +15,7 @@ const emptyStats = (): StoredStats => ({
   bestStreak: 0,
   runs: 0,
   learned: [],
-  tier: { 1: { correct: 0, total: 0 }, 2: { correct: 0, total: 0 }, 3: { correct: 0, total: 0 } },
+  kind: { real: { correct: 0, total: 0 }, fake: { correct: 0, total: 0 } },
 });
 
 export function loadStats(): StoredStats {
@@ -29,7 +29,10 @@ export function loadStats(): StoredStats {
       bestStreak: parsed.bestStreak ?? base.bestStreak,
       runs: parsed.runs ?? base.runs,
       learned: Array.isArray(parsed.learned) ? [...new Set(parsed.learned)] : [],
-      tier: { 1: parsed.tier?.[1] ?? base.tier[1], 2: parsed.tier?.[2] ?? base.tier[2], 3: parsed.tier?.[3] ?? base.tier[3] },
+      kind: {
+        real: parsed.kind?.real ?? base.kind.real,
+        fake: parsed.kind?.fake ?? base.kind.fake,
+      },
     };
   } catch {
     return emptyStats();
@@ -44,16 +47,19 @@ export function saveStats(stats: StoredStats): void {
   }
 }
 
-export function recordRun(stats: StoredStats, run: { score: number; bestStreak: number; learned: string[]; tier: Record<Tier, { correct: number; total: number }> }): StoredStats {
+export function recordRun(
+  stats: StoredStats,
+  run: { score: number; bestStreak: number; learned: string[]; kind: Record<Answer, { correct: number; total: number }> },
+): StoredStats {
   const next: StoredStats = {
     bestScore: Math.max(stats.bestScore, run.score),
     bestStreak: Math.max(stats.bestStreak, run.bestStreak),
     runs: stats.runs + 1,
     learned: [...new Set([...stats.learned, ...run.learned])],
-    tier: { 1: { correct: 0, total: 0 }, 2: { correct: 0, total: 0 }, 3: { correct: 0, total: 0 } },
+    kind: { real: { correct: 0, total: 0 }, fake: { correct: 0, total: 0 } },
   };
-  for (const t of [1, 2, 3] as Tier[]) {
-    next.tier[t] = { correct: stats.tier[t].correct + run.tier[t].correct, total: stats.tier[t].total + run.tier[t].total };
+  for (const k of ['real', 'fake'] as Answer[]) {
+    next.kind[k] = { correct: stats.kind[k].correct + run.kind[k].correct, total: stats.kind[k].total + run.kind[k].total };
   }
   saveStats(next);
   return next;
