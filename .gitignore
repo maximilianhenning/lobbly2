@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/raw/*.xml
+.vibe/
+
+# register snapshots are inputs, never committed (see data/raw/)
+transparency_register_dump.xml

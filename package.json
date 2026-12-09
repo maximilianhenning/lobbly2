@@ -1,0 +1,21 @@
+{
+  "name": "lobbly",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Decode the Brussels bubble: match real EU Transparency Register acronyms to their full names.",
+  "scripts": {
+    "build:bank": "node scripts/build-bank.mjs",
+    "validate": "node scripts/validate-bank.mjs",
+    "rebuild": "node scripts/build-bank.mjs && node scripts/validate-bank.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test-concurrency=1 --test tests/*.test.*"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

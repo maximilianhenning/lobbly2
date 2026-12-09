@@ -1,0 +1,3949 @@
+{
+  "snapshotDate": "2025-06-22",
+  "generatedFrom": "EU Transparency Register ODP export",
+  "questions": [
+    {
+      "id": "q-58744833263-19",
+      "tier": 1,
+      "acronym": "T&E",
+      "correctName": "Transport and Environment (European Federation for Transport and Environment)",
+      "distractors": [
+        "Textiles and European",
+        "Tourismus für Europa",
+        "Travail et Électronique"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€3,994,732",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Transport & Environment's (T&E) vision is a zero-emission mobility system that is affordable and has minimal impacts on our health, climate and environment.",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "58744833263-19",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=58744833263-19",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-57868523887-16",
+      "tier": 1,
+      "acronym": "EDF",
+      "correctName": "European Disability Forum",
+      "distractors": [
+        "Établissements Données Forum",
+        "Europäische Digitalisierung Föderation",
+        "Europäische Daten Fonds"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€1,400,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "We are an umbrella organisation of persons with disabilities that defends the interests of over 100 million persons with disabilities in Europe.",
+      "interests": [
+        "Budget",
+        "Communication",
+        "Culture",
+        "Culture and media"
+      ],
+      "registerId": "57868523887-16",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=57868523887-16",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-6437280268-55",
+      "tier": 1,
+      "acronym": "GDV",
+      "correctName": "Gesamtverband der Deutschen Versicherungswirtschaft e.V.",
+      "distractors": [
+        "Group Dentists Veterinary",
+        "Group Drivers Vocational",
+        "Group Dairy Viticulture"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€2,750,000 – €2,999,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Der Gesamtverband der Deutschen Versicherungswirtschaft (GDV) mit Sitz in Berlin ist die Dachorganisation der privaten Versicherer in Deutschland.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "6437280268-55",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=6437280268-55",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-49806329193-46",
+      "tier": 1,
+      "acronym": "IPPF EN",
+      "correctName": "International Planned Parenthood Federation European Network",
+      "distractors": [
+        "Internationale Pêche pour Pêche Fruits Européenne Nutrition",
+        "Institut Pflege Patienten für Forscher Europäische Netzwerk",
+        "Initiative Paper Plastics Furniture and European Network"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€2,211,628",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The International Planned Parenthood Federation European Network (IPPF EN) is one of 6 regions of the International Planned Parenthood Federation which was founded in 1952 and is the strongest global",
+      "interests": [
+        "Budget",
+        "Climate action",
+        "Education and training",
+        "Employment and social affairs"
+      ],
+      "registerId": "49806329193-46",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=49806329193-46",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-71398235851-66",
+      "tier": 1,
+      "acronym": "OSAE",
+      "correctName": "Ordem dos Solicitadores e dos Agentes de Execução",
+      "distractors": [
+        "Organisation Semences Alimentation pour l'Europe",
+        "Observatorium Sauberkeit Abfall für Europa",
+        "Observatory Steel Automotive for Europe"
+      ],
+      "hints": {
+        "country": "PORTUGAL",
+        "budgetBand": "€3,500,000 – €3,999,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "Ordem dos Solicitadores e dos Agentes de Execução, abreviadamente designada por OSAE, é a associação pública representativa dos solicitadores e dos agentes de execução, gozando de personalidade jurídi",
+      "interests": [
+        "Borders and security",
+        "Competition",
+        "Consumers",
+        "Culture"
+      ],
+      "registerId": "71398235851-66",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=71398235851-66",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-518378748755-96",
+      "tier": 1,
+      "acronym": "WEI",
+      "correctName": "Wind Energy Ireland",
+      "distractors": [
+        "Watchmakers European Initiative",
+        "Wirtschaftsverband Europäischer Initiative",
+        "Wirtschaftsverband Europäischer Institut"
+      ],
+      "hints": {
+        "country": "IRELAND",
+        "budgetBand": "€10,679,842",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Wind Energy Ireland (WEI) is the representative body for the Irish wind industry, working to promote wind energy as an essential, economical and environmentally friendly part of the country’s low-carbon energy future.",
+      "interests": [
+        "Climate action",
+        "Energy"
+      ],
+      "registerId": "518378748755-96",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=518378748755-96",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-567788614987-34",
+      "tier": 1,
+      "acronym": "EAACI",
+      "correctName": "European Academy of Allergy and Clinical Immunology",
+      "distractors": [
+        "European Aviation of Automotive Construction International",
+        "Europäische Arbeitnehmer Arbeit und Chemie Institut",
+        "Europäische Aktien Apotheker für Chemie Initiative"
+      ],
+      "hints": {
+        "country": "SWITZERLAND",
+        "budgetBand": "€6,393,904",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The European Academy of Allergy and Clinical Immunology (EAACI) is an association of clinicians, researchers and allied health professionals, dedicated to improving the health of people affected by allergic diseases.",
+      "interests": [
+        "Climate action",
+        "Environment",
+        "Food safety",
+        "Public health"
+      ],
+      "registerId": "567788614987-34",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=567788614987-34",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-957789253356-86",
+      "tier": 1,
+      "acronym": "ELIAMEP",
+      "correctName": "Hellenic Foundation for European and Foreign Policy",
+      "distractors": [
+        "European Logistics and Importers Automotive Maritime Economics Platform",
+        "Europäische Landwirtschaft Industrie Arbeit und Metall Europäischer Papier",
+        "Europäische Landwirtschaft und Investoren Apotheker Maschinen Europäischer Papier"
+      ],
+      "hints": {
+        "country": "GREECE",
+        "budgetBand": "€1,012,662",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "The Hellenic Foundation for European and Foreign Policy (ELIAMEP) is a private, independent, non-profit-making research and training institute, established in Athens, Greece, in 1988.",
+      "interests": [
+        "Borders and security",
+        "Climate action",
+        "Communication",
+        "Culture"
+      ],
+      "registerId": "957789253356-86",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=957789253356-86",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-53852999821-88",
+      "tier": 1,
+      "acronym": "BayFOR",
+      "correctName": "Bayerische Forschungsallianz (Bavarian Research Alliance) GmbH",
+      "distractors": [
+        "Board Agriculture Youth Forestry and Opticians Roundtable",
+        "Bureau Academies Youth for Fisheries Offshore Roundtable",
+        "Board Academies Youth Furniture for Offshore Roundtable"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€4,407,029",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "Die Bayerische Forschungsallianz (Bavarian Research Alliance) GmbH fördert den Wissenschafts- und Innovationsstandort Bayern im Europäischen Forschungsraum.",
+      "interests": [
+        "Business and industry",
+        "Research and innovation"
+      ],
+      "registerId": "53852999821-88",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=53852999821-88",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-994694795829-46",
+      "tier": 1,
+      "acronym": "UNL",
+      "correctName": "Vereniging Universiteiten van Nederland",
+      "distractors": [
+        "Union Nucléaire Ligue",
+        "Union Navigation League",
+        "Union Netze Liga"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€8,131,014",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Universities of the Netherlands represents the interests of the 14 Dutch research-intensive universities at national and international level.",
+      "interests": [
+        "Budget",
+        "Business and industry",
+        "Competition",
+        "Digital economy and society"
+      ],
+      "registerId": "994694795829-46",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=994694795829-46",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-114144232470-50",
+      "tier": 1,
+      "acronym": "ESTRO",
+      "correctName": "European Society for Radiotherapy and Oncology",
+      "distractors": [
+        "Entreprises Sidérurgie des Textiles Renouvelables Organisation",
+        "Établissements Semences Télécommunications pour Retraite Organisation",
+        "Entreprises Semences et Travailleurs Retraite Organisation"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€8,809,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "ESTRO, the European SocieTy for Radiotherapy & Oncology, is a scientific non-profit organisation whose mission is to further reinforce radiation oncology as a core partner in multidisciplinary cancer",
+      "interests": [
+        "Education and training",
+        "Employment and social affairs",
+        "Energy",
+        "Public health"
+      ],
+      "registerId": "114144232470-50",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=114144232470-50",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-366427819671-47",
+      "tier": 1,
+      "acronym": "ICoCA",
+      "correctName": "International Code of Conduct for Private Security Service Providers Association",
+      "distractors": [
+        "Internationale Charbon Offshore des Câbles Alliance",
+        "Initiative Charbon des Opticiens Compost Alliance",
+        "International Cooperatives for Offshore Crafts Alliance"
+      ],
+      "hints": {
+        "country": "SWITZERLAND",
+        "budgetBand": "€1,750,000 – €1,999,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "The ICoCA was formed to act as the governance and accountablity mechanism for the International Code of Conduct for Private Security Service Providers (\"the Code\").",
+      "interests": [
+        "Agriculture and rural development",
+        "Borders and security",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "366427819671-47",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=366427819671-47",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-168989714324-36",
+      "tier": 1,
+      "acronym": "WECF",
+      "correctName": "Women Engage for a Common Future",
+      "distractors": [
+        "Wirtschaftsverband Europäischer und Chemie Föderation",
+        "Wind European for Coal Federation",
+        "Workers European and Crafts Forum"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€1,680,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "WECF is a nonprofit network dedicated to a gender just and healthy planet for all.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Consumers",
+        "Energy"
+      ],
+      "registerId": "168989714324-36",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=168989714324-36",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-226393850885-39",
+      "tier": 1,
+      "acronym": "HNEE",
+      "correctName": "Hochschule für nachhaltige Entwicklung Eberswalde",
+      "distractors": [
+        "Hydrogène Nucléaire Électricité pour l'Europe",
+        "Hôpitaux Nutrition Eau pour l'Europe",
+        "Hôpitaux Navigation Économie pour l'Europe"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€18,194,336",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Academic institutions"
+      },
+      "description": "- Ausbildung von Studierenden&#xd; - Forschung in den Bereichen Forstwirtschaft, Holzingenieurwesen, nachhaltiges Wirtschaften, Landwirtschaft, Naturschutz&#xd; - Transfer von Forschungsergebnissen in",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Education and training",
+        "Environment"
+      ],
+      "registerId": "226393850885-39",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=226393850885-39",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-773425322899-55",
+      "tier": 1,
+      "acronym": "NHFHI",
+      "correctName": "Nadacia Habitat for Humanity International",
+      "distractors": [
+        "Nucléaire Hydrogène Formation pour Hydrogène Initiative",
+        "Nutrition Hôpitaux des Fruits Hôpitaux Internationale",
+        "Network Health for Fruit Hydrology Initiative"
+      ],
+      "hints": {
+        "country": "SLOVAKIA",
+        "budgetBand": "€6,107,727",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "MAIN FIELDS OF ACTIVITIES: -Community Impact: building and renovating new houses, housing support services, community development -Sector Impact: market development and policy advocacy -Societal Impac",
+      "interests": [
+        "Budget",
+        "Climate action",
+        "Communication",
+        "Employment and social affairs"
+      ],
+      "registerId": "773425322899-55",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=773425322899-55",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-594026247429-89",
+      "tier": 1,
+      "acronym": "NP",
+      "correctName": "Nonviolent Peaceforce",
+      "distractors": [
+        "Nucléaire et Propreté",
+        "Nutrition pour Pharmacie",
+        "Network and Plastics"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€3,410,578",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The mission of Nonviolent Peaceforce (NP) is to protect civilians in violent conflicts through unarmed strategies, build peace side-by-side with local communities, and advocate for the wider adoption",
+      "interests": [
+        "European neighbourhood policy",
+        "External relations",
+        "Foreign affairs and security policy",
+        "Humanitarian aid and civil protection"
+      ],
+      "registerId": "594026247429-89",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=594026247429-89",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-648072719479-16",
+      "tier": 1,
+      "acronym": "BGCI",
+      "correctName": "Botanic Gardens Conservation International",
+      "distractors": [
+        "Bureau Gaz et Câbles Internationale",
+        "Bureau Gaz des Céréales Institut",
+        "Bureau Guilds and Crafts Initiative"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "€1,745,094",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "BGCI's mission is to mobilise botanic gardens and engage partners in securing plant diversity for the well-being of people and the planet.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Education and training",
+        "Environment"
+      ],
+      "registerId": "648072719479-16",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=648072719479-16",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-941043998635-46",
+      "tier": 1,
+      "acronym": "ASL",
+      "correctName": "Association Stéphane Lamart",
+      "distractors": [
+        "Alliance Solaire Ligue",
+        "Association Santé Ligue",
+        "Academy Schools League"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€2,388,378",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Depuis sa création, l'Association Stéphane LAMART \"Pour la défense des droits des animaux\" se bat avec détermination pour offrir une vie digne aux animaux victimes de maltraitance et d'abandon.",
+      "interests": [
+        "Agriculture and rural development",
+        "Environment",
+        "Maritime affairs and fisheries"
+      ],
+      "registerId": "941043998635-46",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=941043998635-46",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-814004995675-67",
+      "tier": 1,
+      "acronym": "HIBCC",
+      "correctName": "Health Industry Business Communications Council",
+      "distractors": [
+        "Hydrogène Industrie Banques des Câbles Comité",
+        "Hôpitaux Infirmières des Brasseurs Câbles Coalition",
+        "Hospitals Inventors of Brewers Clinics Committee"
+      ],
+      "hints": {
+        "country": "UNITED STATES",
+        "budgetBand": "€2,000,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "HIBCC is an internationally accredited standards development organization serving the healthcare supply chain.",
+      "interests": [
+        "Communication",
+        "Digital economy and society",
+        "Public health"
+      ],
+      "registerId": "814004995675-67",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=814004995675-67",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-594078994701-08",
+      "tier": 1,
+      "acronym": "APH",
+      "correctName": "Alliance for Public Health",
+      "distractors": [
+        "Alliance Propreté Hydrogène",
+        "Association Pharmacie Hôpitaux",
+        "Academy Plastics Hydrogen"
+      ],
+      "hints": {
+        "country": "UKRAINE",
+        "budgetBand": "€5,246,736",
+        "budgetKind": "absolute",
+        "financialYear": "2022",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The International Charitable Foundation “Alliance for Public Health” is a leading non-governmental professional organization making a significant impact on the epidemics of HIV/AIDS, tuberculosis, vir",
+      "interests": [
+        "Budget",
+        "Communication",
+        "Culture and media",
+        "Digital economy and society"
+      ],
+      "registerId": "594078994701-08",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=594078994701-08",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-725867194467-32",
+      "tier": 1,
+      "acronym": "INL",
+      "correctName": "International Iberian Nanotechnology Laboratory",
+      "distractors": [
+        "Internationale Nucléaire Ligue",
+        "Initiative Nutrition Ligue",
+        "International Nurses League"
+      ],
+      "hints": {
+        "country": "PORTUGAL",
+        "budgetBand": "€3,500,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "INL, the International Iberian Nanotechnology Laboratory, is the first, and so far the only, fully international research organization in Europe in the field of nanoscience and nanotechnology.",
+      "interests": [
+        "Business and industry",
+        "Digital economy and society",
+        "Education and training",
+        "Energy"
+      ],
+      "registerId": "725867194467-32",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=725867194467-32",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-861442497903-86",
+      "tier": 1,
+      "acronym": "SUHF",
+      "correctName": "Association of Swedish Higher Education Institutions",
+      "distractors": [
+        "Société Universités et Hydrogène Forum",
+        "Syndicat Universités des Hôpitaux Fédération",
+        "Software Universities and Hydrogen Forum"
+      ],
+      "hints": {
+        "country": "SWEDEN",
+        "budgetBand": "€1,651,969",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Academic institutions"
+      },
+      "description": "The Association of Swedish Higher Education Institutions (SUHF) was founded in 1995 as an organisation for institutional cooperation on a voluntary basis.",
+      "interests": [
+        "Education and training",
+        "Research and innovation"
+      ],
+      "registerId": "861442497903-86",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=861442497903-86",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-998275651106-84",
+      "tier": 1,
+      "acronym": "FVMCS",
+      "correctName": "Fondazione Hallgarten-Franchetti Centro studi Villa Montesca",
+      "distractors": [
+        "Forum Viande Machines des Câbles Société",
+        "Fondation Vétérinaires des Médecins Câbles Société",
+        "Foundation Vocational for Medicines Cooperatives Steel"
+      ],
+      "hints": {
+        "country": "ITALY",
+        "budgetBand": "€1,664,704",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "The “Hallgarten-Franchetti Centro Studi Villa Montesca” foundation, also called “Fondazione Villa Montesca” and “Fondazione Centro Studi Villa Montesca” carries on the tradition of the Centro Studi e",
+      "interests": [
+        "Culture",
+        "Culture and media",
+        "Employment and social affairs",
+        "Research and innovation"
+      ],
+      "registerId": "998275651106-84",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=998275651106-84",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-823171519707-31",
+      "tier": 1,
+      "acronym": "GMF - TF",
+      "correctName": "The German Marshall Fund of the United States - The Transatlantic Foundation",
+      "distractors": [
+        "Group Media Forestry and Telecommunications Foundation",
+        "Groupe Médecine Fruits et Textiles Fondation",
+        "Groupe Médecins Finance pour Tourisme Forum"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€4,358,952",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "The Transatlantic Foundation (TF) is the Belgian registered subsidiary of the German Marshall Fund of the United States (GMF) based in its Brussels office.",
+      "interests": [
+        "Borders and security",
+        "Budget",
+        "Climate action",
+        "Digital economy and society"
+      ],
+      "registerId": "823171519707-31",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=823171519707-31",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-408029952471-04",
+      "tier": 1,
+      "acronym": "ASF",
+      "correctName": "Avocats Sans Frontières",
+      "distractors": [
+        "Alliance Software Federation",
+        "Association Santé Fédération",
+        "Association Santé Fondation"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€1,543,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Créée en 1992 à Bruxelles, Avocats Sans Frontières (ASF) est une ONG internationale spécialisée dans la promotion de l’accès à la justice et la défense des droits humains.",
+      "interests": [
+        "Borders and security",
+        "Business and industry",
+        "European neighbourhood policy",
+        "Foreign affairs and security policy"
+      ],
+      "registerId": "408029952471-04",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=408029952471-04",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-681306927105-61",
+      "tier": 1,
+      "acronym": "OGP",
+      "correctName": "Open Government Partnership Secretariat",
+      "distractors": [
+        "Organisation Glass Platform",
+        "Observatoire Gaz Plateforme",
+        "Observatory Guilds Platform"
+      ],
+      "hints": {
+        "country": "UNITED STATES",
+        "budgetBand": "€9,834,343",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Open Government Partnership is a multilateral initiative that aims to secure concrete commitments from national and local governments to promote transparency, empower citizens, fight corruption, a",
+      "interests": [
+        "Banking and financial services",
+        "Budget",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "681306927105-61",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=681306927105-61",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-515716726360-33",
+      "tier": 1,
+      "acronym": "GIG_PIB",
+      "correctName": "Główny Instytut Górnictwa-Państwowy Instytut Badawczy",
+      "distractors": [
+        "Groupe Investisseurs Gaz Propreté pour Informatique Bureau",
+        "Group Inventors Guilds and Plastics Investors Board",
+        "Group Industry Guilds Ports of Installers Bureau"
+      ],
+      "hints": {
+        "country": "POLAND",
+        "budgetBand": "€7,018,266",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "The Central Mining Institute – National Research Institute (GIG-PIB) is a research institute supervised by the Ministry of Industry, connected with the mining industry and the region of Upper Silesia since 1945.",
+      "interests": [
+        "Business and industry",
+        "Education and training",
+        "Employment and social affairs",
+        "Energy"
+      ],
+      "registerId": "515716726360-33",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=515716726360-33",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-350306624336-68",
+      "tier": 1,
+      "acronym": "HNA",
+      "correctName": "Hellenic Naval Academy",
+      "distractors": [
+        "Hydrogen Nurses Association",
+        "Hydrologie Nature Association",
+        "Hôpitaux Nutrition Association"
+      ],
+      "hints": {
+        "country": "GREECE",
+        "budgetBand": "€3,200,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Academic institutions"
+      },
+      "description": "The Hellenic Naval Academy (HNA) is one of the oldest Military and Academic Higher Educational Institution of Greece which was established in November 24, 1845.",
+      "interests": [
+        "Borders and security",
+        "Business and industry",
+        "Climate action",
+        "Communication"
+      ],
+      "registerId": "350306624336-68",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=350306624336-68",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-227557032517-09",
+      "tier": 1,
+      "acronym": "DWA",
+      "correctName": "Deutsche Vereinigung für Wasserwirtschaft, Abwasser und Abfall",
+      "distractors": [
+        "Digital Wheat Association",
+        "Daten Winzer Allianz",
+        "Digitalisierung Wasser Allianz"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€18,507,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "In der Deutschen Vereinigung für Wasserwirtschaft, Abwasser und Abfall e.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Education and training",
+        "Energy"
+      ],
+      "registerId": "227557032517-09",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=227557032517-09",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-072701049484-27",
+      "tier": 1,
+      "acronym": "ICARS",
+      "correctName": "International Centre for Antimicrobial Resistance Solutions",
+      "distractors": [
+        "Initiative Cosmetics Automotive and Road Software",
+        "Institut Compost Assainissement et Recyclage Syndicat",
+        "Institut Ciment Agriculture pour Rail Société"
+      ],
+      "hints": {
+        "country": "DENMARK",
+        "budgetBand": "€8,068,311",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "The International Centre for Antimicrobial Resistance Solutions (ICARS) has the mission to develop and test evidence-based solutions to mitigate AMR in Low- and Middle-Income Countries (LMICs).",
+      "interests": [
+        "Agriculture and rural development",
+        "Food safety",
+        "International co-operation and development",
+        "Public health"
+      ],
+      "registerId": "072701049484-27",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=072701049484-27",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-299813151410-65",
+      "tier": 1,
+      "acronym": "BIG",
+      "correctName": "Breast International Group",
+      "distractors": [
+        "Board Inventors Group",
+        "Bureau Investisseurs Groupe",
+        "Bureau Infirmières Groupe"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€7,933,040",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Breast International Group, a Belgian-based health non-governmental organization, has been at the forefront of academic breast cancer research for over 25 years.",
+      "interests": [
+        "Climate action",
+        "Communication",
+        "Public health",
+        "Research and innovation"
+      ],
+      "registerId": "299813151410-65",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=299813151410-65",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-400419941751-82",
+      "tier": 1,
+      "acronym": "WRAP",
+      "correctName": "Waste & Resources Action Programme",
+      "distractors": [
+        "Water Refuse for Automotive Platform",
+        "Wine Renewables for Academies Platform",
+        "Wine Retailers of Agriculture Platform"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "€5,900,821",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "WRAP is a global environmental action NGO transforming our broken product and food systems to create Circular Living for the benefit of climate, nature and people.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "400419941751-82",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=400419941751-82",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-451019811573-55",
+      "tier": 1,
+      "acronym": "ANA",
+      "correctName": "ACCIONA, S.A.",
+      "distractors": [
+        "Alliance Nurses Association",
+        "Association Nature Alliance",
+        "Association Nutrition Alliance"
+      ],
+      "hints": {
+        "country": "SPAIN",
+        "budgetBand": "€2,531,825",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "Cotizada en el selectivo índice bursátil Ibex-35, ACCIONA es una de las principales corporaciones empresariales españolas, líder en el desarrollo y gestión de infraestructuras, energías renovables, agua y servicios.",
+      "interests": [
+        "Budget",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "451019811573-55",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=451019811573-55",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-335646192149-11",
+      "tier": 1,
+      "acronym": "DSNA",
+      "correctName": "Direction des Services de la Navigation Aérienne",
+      "distractors": [
+        "Digital Software for Nuclear Association",
+        "Délégation Santé et Nature Association",
+        "Délégation Santé et Nutrition Association"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€1,500,000 – €1,749,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "DSNA is the French Air Navigation Service Provider and is certified by EASA as an ANSP, just like all other EU ANSPs.",
+      "interests": [
+        "Climate action",
+        "Environment",
+        "Research and innovation",
+        "Transport"
+      ],
+      "registerId": "335646192149-11",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=335646192149-11",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-071072495830-54",
+      "tier": 1,
+      "acronym": "IWGIA",
+      "correctName": "International Work Group for Indigenous Affairs",
+      "distractors": [
+        "Institut Winzer Gesundheit und Industrie Arbeitsgemeinschaft",
+        "Institut Wasser Gewässer für Industrie Allianz",
+        "Institute Watchmakers and Glass Industry Association"
+      ],
+      "hints": {
+        "country": "DENMARK",
+        "budgetBand": "€1,452,497",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "IWGIA is a non-governmental human rights organisation promoting and defending Indigenous Peoples’ collective and individual rights.",
+      "interests": [
+        "Climate action",
+        "Culture",
+        "Environment",
+        "International co-operation and development"
+      ],
+      "registerId": "071072495830-54",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=071072495830-54",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-742321394422-39",
+      "tier": 1,
+      "acronym": "FNH",
+      "correctName": "Fondation pour la Nature et l'Homme",
+      "distractors": [
+        "Forum Nurses Hydrogen",
+        "Fédération Nature Hydrologie",
+        "Fédération Nutrition Hôpitaux"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€3,807,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "La Fondation pour la Nature et l’Homme œuvre pour que les solutions écologiques deviennent la norme de nos vies, sans laisser personne de côté.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Climate action",
+        "Customs"
+      ],
+      "registerId": "742321394422-39",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=742321394422-39",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-028246494181-15",
+      "tier": 1,
+      "acronym": "GC",
+      "correctName": "Turkish Green Crescent Society",
+      "distractors": [
+        "Group and Cosmetics",
+        "Groupe pour Compost",
+        "Groupe pour Ciment"
+      ],
+      "hints": {
+        "country": "TURKEY",
+        "budgetBand": "€1,086,257",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Green Crescent Society's primary goals are to prevent and combat addictions such as alcohol, tobacco, drugs, technology, and gambling through public health efforts.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Borders and security",
+        "Budget"
+      ],
+      "registerId": "028246494181-15",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=028246494181-15",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-424142598253-24",
+      "tier": 1,
+      "acronym": "IEN",
+      "correctName": "Irish Environmental Network",
+      "distractors": [
+        "Initiative European Network",
+        "Institut Européen Nature",
+        "Institut Européen Nutrition"
+      ],
+      "hints": {
+        "country": "IRELAND",
+        "budgetBand": "€2,550,009",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Irish Environmental Network is a network of individual environmental Non-Government Organisations (NGOs) that work individually and, as appropriate, jointly to protect and enhance the environment,",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Economy, finance and the euro",
+        "Environment"
+      ],
+      "registerId": "424142598253-24",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=424142598253-24",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-247154952406-33",
+      "tier": 1,
+      "acronym": "DCU",
+      "correctName": "Dublin City University",
+      "distractors": [
+        "Digital Cosmetics Union",
+        "Délégation Compost Union",
+        "Délégation Ciment Union"
+      ],
+      "hints": {
+        "country": "IRELAND",
+        "budgetBand": "€11,069,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Academic institutions"
+      },
+      "description": "The DCU Strategy 2023 - 2028 sees the University continue our mission to transform lives and societies, striving to be a leading and innovative European University distinguished by the quality of the",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Borders and security",
+        "Budget"
+      ],
+      "registerId": "247154952406-33",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=247154952406-33",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-604212735960-64",
+      "tier": 1,
+      "acronym": "EAA",
+      "correctName": "Umweltbundesamt GmbH - Environment Agency Austria",
+      "distractors": [
+        "European Actuaries Association",
+        "Entreprises Assainissement Association",
+        "European Academies Alliance"
+      ],
+      "hints": {
+        "country": "AUSTRIA",
+        "budgetBand": "€12,919,661",
+        "budgetKind": "absolute",
+        "financialYear": "2022",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "The Environment Agency Austria (EAA) is the expert authority of the federal government in Austria for environmental protection and environmental control.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Energy",
+        "Enlargement"
+      ],
+      "registerId": "604212735960-64",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=604212735960-64",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-555922245117-34",
+      "tier": 1,
+      "acronym": "ATB",
+      "correctName": "Leibniz-Institut für Agrartechnik und Bioökonomie e.V.",
+      "distractors": [
+        "Alliance Technology Board",
+        "Association Turbines Bureau",
+        "Academy Trade Board"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€14,884,447",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "The Leibniz Institute for Agricultural Engineering and Bioeconomy is a pioneer and a driver of bioeconomy research.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Digital economy and society",
+        "Energy"
+      ],
+      "registerId": "555922245117-34",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=555922245117-34",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-141853525629-40",
+      "tier": 1,
+      "acronym": "UK",
+      "correctName": "Univerzita Komenského v Bratislave",
+      "distractors": [
+        "Union and Knowledge",
+        "Union und Kliniken",
+        "Union und Klima"
+      ],
+      "hints": {
+        "country": "SLOVAKIA",
+        "budgetBand": "€3,970,822",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Academic institutions"
+      },
+      "description": "Comenius University in Bratislava (CU) is the oldest, largest and highest quality university in Slovakia with almost 22 800 students and more than 2400 full-time academic staff.",
+      "interests": [
+        "Banking and financial services",
+        "Borders and security",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "141853525629-40",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=141853525629-40",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-132444393028-75",
+      "tier": 1,
+      "acronym": "CAIF",
+      "correctName": "Cooperative AI Foundation",
+      "distractors": [
+        "Conseil Assainissement et Industrie Fondation",
+        "Confédération Assainissement des Infirmières Fédération",
+        "Coalition Academies and Investors Foundation"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "€2,277,208",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "Supporting research and practice on the cooperative intelligence of advanced AI for the benefit of all.",
+      "interests": [
+        "Digital economy and society",
+        "International co-operation and development",
+        "Research and innovation"
+      ],
+      "registerId": "132444393028-75",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=132444393028-75",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-422355096466-42",
+      "tier": 1,
+      "acronym": "COEC",
+      "correctName": "Comité Olímpico Ecuatoriano",
+      "distractors": [
+        "Confédération Offshore et Européenne Coalition",
+        "Council Offshore and European Coalition",
+        "Conseil Opticiens pour Européen Confédération"
+      ],
+      "hints": {
+        "country": "ECUADOR",
+        "budgetBand": "€1,887,818",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Ecuadorian Olympic Committee, abbreviated as COEC (distinct from the COE, the Spanish Olympic Committee), is a private, non-profit legal institution established in accordance with Olympic regulati",
+      "interests": [
+        "Sport",
+        "Youth"
+      ],
+      "registerId": "422355096466-42",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=422355096466-42",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-880835352417-22",
+      "tier": 1,
+      "acronym": "GCERF",
+      "correctName": "Global Community Engagement and Resilience Fund",
+      "distractors": [
+        "Groupe Charbon Européen et Renouvelables Fédération",
+        "Group Credit and European Retailers Foundation",
+        "Groupe Compost et Européen Recyclage Fondation"
+      ],
+      "hints": {
+        "country": "SWITZERLAND",
+        "budgetBand": "€3,000,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "GCERF is the global fund to prevent violent extremism.",
+      "interests": [
+        "Climate action",
+        "Education and training",
+        "External relations",
+        "Foreign affairs and security policy"
+      ],
+      "registerId": "880835352417-22",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=880835352417-22",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-270225149770-57",
+      "tier": 1,
+      "acronym": "ESE",
+      "correctName": "European Society of Endocrinology",
+      "distractors": [
+        "Entreprises Solaire pour l'Europe",
+        "Entreprises Santé pour l'Europe",
+        "Entreprises Sidérurgie pour l'Europe"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "€4,738,623",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The European Society of Endocrinology is at the centre of Europe's endocrine community.",
+      "interests": [
+        "Climate action",
+        "Education and training",
+        "Environment",
+        "Food safety"
+      ],
+      "registerId": "270225149770-57",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=270225149770-57",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-070652642912-86",
+      "tier": 1,
+      "acronym": "WWF PL",
+      "correctName": "Fundacja WWF Polska",
+      "distractors": [
+        "Wind Waste Farmers and Pensions League",
+        "Wine Water and Finance Pensions League",
+        "Wirtschaftsverband Winzer für Fischerei Papier Liga"
+      ],
+      "hints": {
+        "country": "POLAND",
+        "budgetBand": "€8,505,400",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "We protect relic Carpathian Forest, rebuild the population of the lowland lynx in Masuria, prevent pollution of the Baltic Sea, propose a wise and friendly law on forest management and felling of stan",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "070652642912-86",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=070652642912-86",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-387674033257-12",
+      "tier": 1,
+      "acronym": "MTB",
+      "correctName": "Mind the Bridge",
+      "distractors": [
+        "Mouvement Télécommunications Bureau",
+        "Machinery Turbines Board",
+        "Maschinen Textilien Bundesverband"
+      ],
+      "hints": {
+        "country": "ITALY",
+        "budgetBand": "€1,010,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Mind the Bridge is a global organization that provides Innovation advisory services for corporates and startups.",
+      "interests": [
+        "Digital economy and society",
+        "Education and training"
+      ],
+      "registerId": "387674033257-12",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=387674033257-12",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-035163533684-92",
+      "tier": 1,
+      "acronym": "HHC",
+      "correctName": "Hope and Homes for Children",
+      "distractors": [
+        "Hydrogène Hydrogène Comité",
+        "Hydrologie Hydrologie Confédération",
+        "Handwerker Häfen Chemie"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "€2,054,320",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The mission of Hope and Homes for Children (HHC) is to be the catalyst for the global elimination of institutional care for children.",
+      "interests": [
+        "Budget",
+        "Education and training",
+        "Employment and social affairs",
+        "Enlargement"
+      ],
+      "registerId": "035163533684-92",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=035163533684-92",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-06698681039-26",
+      "tier": 2,
+      "acronym": "ETUC",
+      "correctName": "EUROPEAN TRADE UNION CONFEDERATION",
+      "distractors": [
+        "Établissements Textiles et Universités Conseil",
+        "Europäische Tourismus und Umwelt Chemie",
+        "European Textiles for Utilities Coalition"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€486,863",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "Set up in 1973, the ETUC comprises 93 national trade union confederations in 41 countries, plus 10 European trade union federations.",
+      "interests": [
+        "Budget",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "06698681039-26",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=06698681039-26",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-6168551998-60",
+      "tier": 2,
+      "acronym": "A.I.S.E.",
+      "correctName": "Association Internationale de la Savonnerie, de la Détergence et des Produits d'Entretien",
+      "distractors": [
+        "Arbeitsgemeinschaft Industrie Schifffahrt für Europa",
+        "Association Infirmières Solaire pour l'Europe",
+        "Alliance Importers Surgical for Europe"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€10,000 – €500,000",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "A.I.S.E. is the voice of a prospering cleaning products and hygiene industry which serves society in a safe, innovative and sustainable way A.I.S.E., engages with the EU Institutions and provide scien",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Competition",
+        "Consumers"
+      ],
+      "registerId": "6168551998-60",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=6168551998-60",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-56047551356-84",
+      "tier": 2,
+      "acronym": "ESWET",
+      "correctName": "European Suppliers of Waste-to-Energy Technology",
+      "distractors": [
+        "European Savings Wind for Economics Technology",
+        "Europäische Saatgut für Wein Europäischer Technologie",
+        "Europäische Software und Wissenschaft Europäischer Technologie"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "ESWET is the association grouping the European Suppliers of Waste-to-Energy Technology.",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "Environment",
+        "Research and innovation"
+      ],
+      "registerId": "56047551356-84",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=56047551356-84",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-2050009628-31",
+      "tier": 2,
+      "acronym": "COCERAL",
+      "correctName": "Comité du commerce des céréales, aliments du bétail, oléagineux, huile d'olive, huiles et graisses et agrofournitures de l'U.E.",
+      "distractors": [
+        "Confédération Opticiens et Chercheurs Européenne Renouvelables Assurance Ligue",
+        "Conseil Offshore Charbon Européen et Renouvelables Automobile Ligue",
+        "Confédération Offshore Chercheurs pour Européenne Retraite Assainissement Ligue"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€500,000 – €599,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "Coceral objectives are to represent and promote the interests of the grain, feedstuffs, rice, olive oil and agro-supply trade associations operating within Europe;&#xd; to proactively monitor and guid",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Consumers",
+        "Customs"
+      ],
+      "registerId": "2050009628-31",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=2050009628-31",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-85076002321-31",
+      "tier": 2,
+      "acronym": "FEDIOL",
+      "correctName": "The EU Vegetable Oil and Proteinmeal Industry",
+      "distractors": [
+        "Foundation European Dentists Investors for Opticians League",
+        "Fédération Européenne Dentistes Infirmières des Opticiens Ligue",
+        "Föderation Europäische für Digitalisierung Ingenieure Obst Liga"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "FEDIOL is the federation representing the interests of the European Vegetable Oil and Proteinmeal Industry.",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Climate action",
+        "Consumers"
+      ],
+      "registerId": "85076002321-31",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=85076002321-31",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-47031804648-91",
+      "tier": 2,
+      "acronym": "CEPE",
+      "correctName": "European Council of the Paint, Printing Ink and Artists' Colours Industry",
+      "distractors": [
+        "Chemie Europäische Pharmazie für Europa",
+        "Chemie Europäischer Pharmazie für Europa",
+        "Comité Européen Plastiques pour l'Europe"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€400,000 – €499,999",
+        "budgetKind": "range",
+        "financialYear": "2022",
+        "category": "Trade and business associations"
+      },
+      "description": "CEPE is a non-profit-making organisation.",
+      "interests": [
+        "Education and training",
+        "Environment",
+        "Food safety"
+      ],
+      "registerId": "47031804648-91",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=47031804648-91",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-04077716126-17",
+      "tier": 2,
+      "acronym": "EIGA",
+      "correctName": "European Industrial Gases Association AISBL",
+      "distractors": [
+        "Entreprises Infirmières pour Gaz Alliance",
+        "Entreprises Investisseurs pour Gaz Association",
+        "Établissements Investisseurs et Gaz Alliance"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "The aims of EIGA focus on the safety, environmental, climate change, regulatory and technical aspects of the production, distribution and use of industrial gases including food gases and medical gases",
+      "interests": [
+        "Borders and security",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "04077716126-17",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=04077716126-17",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-568717115528-72",
+      "tier": 2,
+      "acronym": "A.SPIRE",
+      "correctName": "Association for Sustainable Process Industry through Resource and Energy Efficiency",
+      "distractors": [
+        "Association Surgical and Patients Insurance Road for Europe",
+        "Alliance Savings and Pensions Insurance Retailers for Europe",
+        "Arbeitsgemeinschaft Schifffahrt und Patienten Investoren Reifen für Europa"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "A.SPIRE aisbl is an international non-profit association formed to represent the private sector as a partner in the Sustainable Process Industry through Resource and Energy Efficiency (SPIRE) Public-P",
+      "interests": [
+        "Budget",
+        "Business and industry",
+        "Climate action",
+        "Digital economy and society"
+      ],
+      "registerId": "568717115528-72",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=568717115528-72",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-131992710104-83",
+      "tier": 2,
+      "acronym": "AFEMS",
+      "correctName": "Association des Fabricants Européens de Munitions de Sport",
+      "distractors": [
+        "Alliance Foundries and European Machinery Steel",
+        "Alliance Formation Européenne pour Médecine Société",
+        "Alliance Finance European of Media Software"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€500,000 – €599,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "It is a non-profit organisation set up in 1951 to continue the work started in 1898 by the International Ammunition Convention.",
+      "interests": [
+        "Agriculture and rural development",
+        "Borders and security",
+        "Business and industry",
+        "Consumers"
+      ],
+      "registerId": "131992710104-83",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=131992710104-83",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-495734793544-29",
+      "tier": 2,
+      "acronym": "FEEM",
+      "correctName": "Federation of European Explosives Manufacturers",
+      "distractors": [
+        "Foundation European and Electricity Medicines",
+        "Fédération Européenne et Éducation Mouvement",
+        "Foundation European for Electronics Media"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "The global objective of the Federation is the advancement of the commercial explosives industry in the widest sense with particular regard to safety, quality, security, environment and legal concerns.",
+      "interests": [
+        "Business and industry",
+        "Customs",
+        "Foreign affairs and security policy",
+        "Single market"
+      ],
+      "registerId": "495734793544-29",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=495734793544-29",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-72197913011-06",
+      "tier": 2,
+      "acronym": "ETUCE",
+      "correctName": "European Trade Union Committee for Education",
+      "distractors": [
+        "Établissements Tourisme des Universités Conducteurs pour l'Europe",
+        "Établissements Tourisme des Universités Crédit pour l'Europe",
+        "Entreprises Télécommunications et Universités Chimie pour l'Europe"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€400,000 – €499,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "ETUCE is the teachers’ voice in Europe and represents 127 education trade unions in Europe, i.e., 11 million teachers, academics, and other education personnel at all levels of education.",
+      "interests": [
+        "Borders and security",
+        "Budget",
+        "Climate action",
+        "Communication"
+      ],
+      "registerId": "72197913011-06",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=72197913011-06",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-09307393718-06",
+      "tier": 2,
+      "acronym": "EPRA",
+      "correctName": "European Public Real Estate Association",
+      "distractors": [
+        "Europäische Pflege für Recycling Allianz",
+        "Entreprises Papier des Routiers Alliance",
+        "European Plastics of Research Academy"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "EPRA, the European Public Real Estate Association, is the voice of the publicly traded European real estate sector.",
+      "interests": [
+        "Banking and financial services",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "09307393718-06",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=09307393718-06",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-74081206759-11",
+      "tier": 2,
+      "acronym": "CPME",
+      "correctName": "Confédération des Petites et Moyennes Entreprises",
+      "distractors": [
+        "Coalition Plastics Mining for Europe",
+        "Chemie Patienten Medien für Europa",
+        "Conseil Propreté Médecine pour l'Europe"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€200,000 – €299,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "La CPME, Confédération des Petites et Moyennes Entreprises, est une organisation patronale interprofessionnelle, privée et indépendante, dont la représentativité est officiellement reconnue.",
+      "interests": [
+        "Banking and financial services",
+        "Budget",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "74081206759-11",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=74081206759-11",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-55481528937-66",
+      "tier": 2,
+      "acronym": "CEC",
+      "correctName": "Conference of European Churches",
+      "distractors": [
+        "Coalition European Confederation",
+        "Conseil Européen Confédération",
+        "Coalition European Committee"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€103,919",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Organisations representing churches and religious communities"
+      },
+      "description": "The Conference of European Churches (CEC), founded in 1959, is a fellowship of some 114 Orthodox, Protestant, Anglican and Old Catholic Churches from all countries of Europe, plus 40 national councils",
+      "interests": [
+        "Agriculture and rural development",
+        "Borders and security",
+        "Budget",
+        "Business and industry"
+      ],
+      "registerId": "55481528937-66",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=55481528937-66",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-5950962136-12",
+      "tier": 2,
+      "acronym": "ENPA",
+      "correctName": "European Newspaper Publishers' Association",
+      "distractors": [
+        "Europäische Natur für Patienten Arbeitsgemeinschaft",
+        "European Nurses and Plastics Academy",
+        "Europäische Natur und Patienten Arbeitsgemeinschaft"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€300,000 – €399,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "The European Newspaper Publishers' Association (ENPA) is the voice of the newspaper publishing industry in Europe.",
+      "interests": [
+        "Borders and security",
+        "Business and industry",
+        "Climate action",
+        "Communication"
+      ],
+      "registerId": "5950962136-12",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=5950962136-12",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-642021133017-02",
+      "tier": 2,
+      "acronym": "EuPIA",
+      "correctName": "European Printing Ink Association",
+      "distractors": [
+        "Europäische Umwelt und Papier Industrie Arbeitsgemeinschaft",
+        "Europäische Universitäten für Pharmazie Ingenieure Allianz",
+        "European Universities and Poultry Investors Association"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "EuPIA represents the interests of the Printing Inks and Varnishes Industry in Europe.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Competition",
+        "Consumers"
+      ],
+      "registerId": "642021133017-02",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=642021133017-02",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-84244281858-12",
+      "tier": 2,
+      "acronym": "EBB",
+      "correctName": "European Biodiesel Board",
+      "distractors": [
+        "European Brokers Bureau",
+        "European Biogas Board",
+        "European Broadband Bureau"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€10,000 – €100,000",
+        "budgetKind": "range",
+        "financialYear": "2022",
+        "category": "Trade and business associations"
+      },
+      "description": "The European Biodiesel Board also known as EBB, is a non-profit organisation established in January 1997.",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "84244281858-12",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=84244281858-12",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-276420494441-05",
+      "tier": 2,
+      "acronym": "EABA",
+      "correctName": "EUROPEAN ALGAE BIOMASS ASSOCIATION",
+      "distractors": [
+        "European Academies for Biogas Academy",
+        "European Actuaries and Brokers Alliance",
+        "European Agriculture and Beverages Alliance"
+      ],
+      "hints": {
+        "country": "ITALY",
+        "budgetBand": "€146,521",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The general objective of the European Algae Biomass Association (EABA) is to promote mutual interchange and cooperation in the field of algae biomass production transformation and use, including biofu",
+      "interests": [
+        "Energy",
+        "Food safety",
+        "Maritime affairs and fisheries"
+      ],
+      "registerId": "276420494441-05",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=276420494441-05",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-857375848714-69",
+      "tier": 2,
+      "acronym": "JRAIA",
+      "correctName": "The Japan Refrigeration and Air Conditioning Industry Association",
+      "distractors": [
+        "Journalistes Renouvelables des Artisans Industrie Association",
+        "Journalisten Rente und Abfall Ingenieure Allianz",
+        "Justice Renouvelables Automobile des Infirmières Alliance"
+      ],
+      "hints": {
+        "country": "JAPAN",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023–2024",
+        "category": "Trade and business associations"
+      },
+      "description": "The Japan Refrigeration and Air conditioning Industry Association (JRAIA) and its member companies represent the interests of producers and developers of refrigeration, air conditioning and heat pump equipment.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Customs",
+        "Energy"
+      ],
+      "registerId": "857375848714-69",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=857375848714-69",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-767181923899-75",
+      "tier": 2,
+      "acronym": "NVM",
+      "correctName": "Nederlandse Coöperatieve Vereniging voor Makelaars en Taxateurs in onroerende goederen",
+      "distractors": [
+        "Nature Verre Mouvement",
+        "Netzwerk Versicherungen Medien",
+        "Nutrition Vétérinaires Mouvement"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Met inachtneming van het algemeen belang, te behartigen de belangen van haar leden alsmede het vormen en versterken van de collegialiteit tussen de leden.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Consumers",
+        "Digital economy and society"
+      ],
+      "registerId": "767181923899-75",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=767181923899-75",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-579989047262-59",
+      "tier": 2,
+      "acronym": "ASLB",
+      "correctName": "ASL Airlines Belgium",
+      "distractors": [
+        "Association Sidérurgie pour Lait Bureau",
+        "Arbeitsgemeinschaft Software und Luftfahrt Büro",
+        "Alliance Soins et Logistique Bureau"
+      ],
+      "hints": {
+        "country": "IRELAND",
+        "budgetBand": "€796,673",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "ASL Airlines Belgium along with European Cargo Alliance represents the interests of European air cargo carriers.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Competition",
+        "Energy"
+      ],
+      "registerId": "579989047262-59",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=579989047262-59",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-588771246998-44",
+      "tier": 2,
+      "acronym": "GISBIR",
+      "correctName": "Turkish Shipbuilders' Association",
+      "distractors": [
+        "Groupe Industrie Sidérurgie des Bijoutiers Industrie Réseau",
+        "Group Industry Sanitation Beverages for Inventors Roundtable",
+        "Gruppe Industrie Sauberkeit und Beschäftigung Ingenieure Rat"
+      ],
+      "hints": {
+        "country": "TURKEY",
+        "budgetBand": "€400,000 – €499,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Improving the Turkish shipbuilding industry, helping the Turkish shipyards to take place in the world market, finding solutions for problems of shipyards through relevant authorities, associations, an",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Environment",
+        "External relations"
+      ],
+      "registerId": "588771246998-44",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=588771246998-44",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-748188448880-77",
+      "tier": 2,
+      "acronym": "ANNF",
+      "correctName": "Asociación Navarra Nuevo Futuro",
+      "distractors": [
+        "Association Nature pour Nutrition Forum",
+        "Arbeitsgemeinschaft Natur und Netze Fonds",
+        "Alliance Nutrition et Nutrition Forum"
+      ],
+      "hints": {
+        "country": "SPAIN",
+        "budgetBand": "€125,513",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Since 1971 we have worked in child protection & the promotion of children´s rights.",
+      "interests": [
+        "Education and training",
+        "International co-operation and development",
+        "Justice and fundamental rights",
+        "Youth"
+      ],
+      "registerId": "748188448880-77",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=748188448880-77",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-451979836829-29",
+      "tier": 2,
+      "acronym": "AAE",
+      "correctName": "Abertis Autopistas España, S.A.",
+      "distractors": [
+        "Association Artisans pour l'Europe",
+        "Arbeitsgemeinschaft Ausbildung für Europa",
+        "Alliance Agriculture pour l'Europe"
+      ],
+      "hints": {
+        "country": "SPAIN",
+        "budgetBand": "€300,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "Gestión de infraestructuras de autopistas de peaje en el ámbito territorial de España",
+      "interests": [
+        "Borders and security",
+        "Business and industry",
+        "Climate action",
+        "Consumers"
+      ],
+      "registerId": "451979836829-29",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=451979836829-29",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-607998918721-96",
+      "tier": 2,
+      "acronym": "GRDF",
+      "correctName": "Gaz Réseau Distribution France",
+      "distractors": [
+        "Groupe Routiers des Dentistes Forum",
+        "Gruppe Rente und Daten Fonds",
+        "Groupe Renouvelables et Dentistes Forum"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€300,000 – €399,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "GRDF est en charge de la gestion de 95 % du réseau de distribution de gaz naturel en France.",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Climate action",
+        "Consumers"
+      ],
+      "registerId": "607998918721-96",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=607998918721-96",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-872699932475-47",
+      "tier": 2,
+      "acronym": "HVB",
+      "correctName": "Hauptverband des Österreichischen Buchhandels",
+      "distractors": [
+        "Hydrologie Verre Bureau",
+        "Handel Versicherungen Bundesverband",
+        "Hôpitaux Vétérinaires Bureau"
+      ],
+      "hints": {
+        "country": "AUSTRIA",
+        "budgetBand": "€300,000 – €399,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "Seit 1859 vertritt der Hauptverband des Österreichischen Buchhandels überparteilich und sachorientiert die Interessen der BuchhändlerInnen, VerlegerInnen, Auslieferer, VerlagsvertreterInnen und Antiqu",
+      "interests": [
+        "Business and industry",
+        "Culture",
+        "Culture and media",
+        "Digital economy and society"
+      ],
+      "registerId": "872699932475-47",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=872699932475-47",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-188886394758-52",
+      "tier": 2,
+      "acronym": "JADE",
+      "correctName": "Association nationale Jeunes AiDants Ensemble",
+      "distractors": [
+        "Journalistes Artisans Données pour l'Europe",
+        "Journalisten Ausbildung Daten für Europa",
+        "Justice Agriculture Dentistes pour l'Europe"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€200,000 – €299,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "L'association nationale JADE est une association ressource en France sur le sujet des jeunes aidants, nous avons plusieurs missions dont les deux principales sont: Soutenir les jeunes aidants avec",
+      "interests": [
+        "Education and training",
+        "Public health",
+        "Youth"
+      ],
+      "registerId": "188886394758-52",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=188886394758-52",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-954652498646-59",
+      "tier": 2,
+      "acronym": "geoland",
+      "correctName": "Geo&Land Sh.p.k.",
+      "distractors": [
+        "Groupe Européen Opticiens Logiciels des Artisans Navigation Délégation",
+        "Gruppe Europäischer und Obst Lehrer Ärzte Netze Daten",
+        "Groupe Européen Opticiens des Logiciels Artisans Nutrition Délégation"
+      ],
+      "hints": {
+        "country": "KOSOVO (*)",
+        "budgetBand": "€900,000 – €999,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "Geo&Land is a dynamic consultancy at the intersection of geospatial intelligence, environmental management, and digital innovation.",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Climate action",
+        "Communication"
+      ],
+      "registerId": "954652498646-59",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=954652498646-59",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-967579425569-80",
+      "tier": 2,
+      "acronym": "KCR",
+      "correctName": "Konecranes Plc",
+      "distractors": [
+        "Kammer Chemie Ring",
+        "Kammer Chemie Rat",
+        "Keels Clinics Roundtable"
+      ],
+      "hints": {
+        "country": "FINLAND",
+        "budgetBand": "€209,947",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "Konecranes is a global leader in material handling solutions, serving a broad range of customers across multiple industries.",
+      "interests": [
+        "Competition",
+        "Customs",
+        "Digital economy and society",
+        "Environment"
+      ],
+      "registerId": "967579425569-80",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=967579425569-80",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-549378714499-39",
+      "tier": 2,
+      "acronym": "CA",
+      "correctName": "CITTADINANZATTIVA APS",
+      "distractors": [
+        "Chemie und Ausbildung",
+        "Coalition pour Agriculture",
+        "Chemie für Abfall"
+      ],
+      "hints": {
+        "country": "ITALY",
+        "budgetBand": "€489,389",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Cittadinanzattiva APS (www.cittadinanzattiva.it) is an organization, founded in Italy in 1978, which promotes citizens' activism for the protection of rights, the care of common goods, the support for",
+      "interests": [
+        "Consumers",
+        "Education and training",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "549378714499-39",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=549378714499-39",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-333399732805-59",
+      "tier": 2,
+      "acronym": "CLC",
+      "correctName": "Climate Leadership Coalition",
+      "distractors": [
+        "Coalition Logiciels Conseil",
+        "Comité Logistique Conseil",
+        "Council Landfill Committee"
+      ],
+      "hints": {
+        "country": "FINLAND",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Yhdistyksen tarkoituksena on vaikuttaa elinkeinoelämän, tutkimusorganisaatioiden, kaupunkien ynnä muiden tahojen yleiseen kilpailukykyyn ja valmiuteen vastata ilmastonmuutoksen ja luonnonvarojen riitt",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "333399732805-59",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=333399732805-59",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-188950615786-50",
+      "tier": 2,
+      "acronym": "FT",
+      "correctName": "FORWARD THINKING",
+      "distractors": [
+        "Forum des Télécommunications",
+        "Fondation pour Tourisme",
+        "Föderation für Transport"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "€166,205",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Forward Thinking is a proactive, demand-driven, facilitative organisation that works:&#xd; &#xd; To promote a more inclusive peace process in the Middle East.&#xd; &#xd; To facilitate political dialog",
+      "interests": [
+        "Foreign affairs and security policy",
+        "Humanitarian aid and civil protection",
+        "International co-operation and development",
+        "Youth"
+      ],
+      "registerId": "188950615786-50",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=188950615786-50",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-813638952966-21",
+      "tier": 2,
+      "acronym": "CLTB",
+      "correctName": "Community Land Trust Brussel",
+      "distractors": [
+        "Coalition Logiciels et Télécommunications Bureau",
+        "Comité Logistique des Transports Bureau",
+        "Chemie Luftfahrt und Technologie Bundesverband"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€148,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Community Land Trust Brussel biedt Brusselaars met een laag inkomen de kans om te wonen in betaalbare, duurzame en kwaliteitsvolle woningen.&#xd; Het werk van Community Land Trust Brussel beperkt zich",
+      "interests": [
+        "Climate action",
+        "Employment and social affairs",
+        "Energy",
+        "Migration and asylum"
+      ],
+      "registerId": "813638952966-21",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=813638952966-21",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-406418746957-35",
+      "tier": 2,
+      "acronym": "SPB-EICB",
+      "correctName": "Stichting Projecten Binnenvaart, Expertise Innovatie Centrum Binnenvaart",
+      "distractors": [
+        "Société Papier Banque Européenne et Ingénieurs Chercheurs Bureau",
+        "Société Pneumatiques Boulangers Européenne pour Industrie Conducteurs Bureau",
+        "Stiftung Pharmazie Buchführung Europäische für Investoren Chemie Bundesverband"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€298,846",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Research, knowledge gaining, dissemination and communication on the topic of sustainable inland navigation, mainly targetting air pollutant and GHG emission reduction.",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "Environment",
+        "Trans-European Networks"
+      ],
+      "registerId": "406418746957-35",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=406418746957-35",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-548890433571-39",
+      "tier": 2,
+      "acronym": "DVT",
+      "correctName": "Deutscher Verband Tiernahrung e.V.",
+      "distractors": [
+        "Direction Verre Télécommunications",
+        "Direction Véhicules Transports",
+        "Daten Versicherungen Technologie"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Der Deutsche Verband Tiernahrung e. V. (DVT) vertritt als unabhängiger Wirtschaftsverband klassischer Prägung die Interessen der Unternehmen, die Futtermittel (Tiernahrung wie Mischfutter, Mineralfutt",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Food safety"
+      ],
+      "registerId": "548890433571-39",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=548890433571-39",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-672925349077-62",
+      "tier": 2,
+      "acronym": "BBB",
+      "correctName": "Bayerischer Brauerbund e. V.",
+      "distractors": [
+        "Bundesverband Beschäftigung Büro",
+        "Board Broadband Bureau",
+        "Bundesverband Banken Büro"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "Der Bayerische Brauerbund ist die Standes- und Interessenvertretung der bayerischen Brauwirtschaft.",
+      "interests": [
+        "Agriculture and rural development",
+        "Budget",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "672925349077-62",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=672925349077-62",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-694419443631-69",
+      "tier": 2,
+      "acronym": "CNCA",
+      "correctName": "Coordinamento Nazionale Comunità di Accoglienza",
+      "distractors": [
+        "Coalition Numérique et Carrières Association",
+        "Comité Navigation des Conducteurs Alliance",
+        "Chemie Netze und Chemie Allianz"
+      ],
+      "hints": {
+        "country": "ITALY",
+        "budgetBand": "€205,639",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "CNCA is a Federation of approximately 250 third‐sector organizations.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Culture",
+        "Culture and media"
+      ],
+      "registerId": "694419443631-69",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=694419443631-69",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-148924639670-82",
+      "tier": 2,
+      "acronym": "EWOB",
+      "correctName": "European Women on Boards",
+      "distractors": [
+        "Europäische Wissen für Obst Bundesverband",
+        "European Water and Offshore Bureau",
+        "Europäische Windkraft und Obst Bundesverband"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€267,164",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "European Women on Boards is a Brussels-based non-profit association with focus on promoting gender equality in European decision-making.",
+      "interests": [
+        "Education and training",
+        "Employment and social affairs",
+        "International co-operation and development",
+        "Justice and fundamental rights"
+      ],
+      "registerId": "148924639670-82",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=148924639670-82",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-698731952334-54",
+      "tier": 2,
+      "acronym": "ECO SD",
+      "correctName": "Federation of Egyptian Industries - Environmental Compliance Office",
+      "distractors": [
+        "Établissements Courtiers Opticiens et Semences Direction",
+        "Établissements Conducteurs pour Offshore Savoir Délégation",
+        "Europäische Chemie und Obst Solar Daten"
+      ],
+      "hints": {
+        "country": "EGYPT",
+        "budgetBand": "€400,000 – €499,999",
+        "budgetKind": "range",
+        "financialYear": "2022",
+        "category": "Trade and business associations"
+      },
+      "description": "The Environmental Compliance Office & Sustainable Development (FEI / ECOSD) was established at FEI as an independent centre of excellence for Sustainable Development and Energy Efficiency striving to",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Environment",
+        "European neighbourhood policy"
+      ],
+      "registerId": "698731952334-54",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=698731952334-54",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-548212735276-89",
+      "tier": 2,
+      "acronym": "BSP",
+      "correctName": "Związek Pracodawców Business & Science Poland",
+      "distractors": [
+        "Bureau Sciences Partenariat",
+        "Bureau Soins Plateforme",
+        "Bundesverband Schifffahrt Papier"
+      ],
+      "hints": {
+        "country": "POLAND",
+        "budgetBand": "€700,000 – €799,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Business & Science Poland (BSP) is a union of employers registered in Poland.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Budget",
+        "Business and industry"
+      ],
+      "registerId": "548212735276-89",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=548212735276-89",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-990508952436-36",
+      "tier": 2,
+      "acronym": "RHC-ETIP",
+      "correctName": "The European Technology and Innovation Platform on Renewable Heating & Cooling",
+      "distractors": [
+        "Réseau Hôpitaux Carrières Européen et Télécommunications Ingénieurs Partenariat",
+        "Réseau Hydrologie Conducteurs Européen des Transports Investisseurs Plateforme",
+        "Rat Handel Chemie Europäische für Tourismus Investoren Pflege"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€349,795",
+        "budgetKind": "absolute",
+        "financialYear": "2023–2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The European Technology and Innovation Platform on Renewable Heating and Cooling (RHC-ETIP), aims at playing a decisive role in protecting Europe’s leading position in renewable heating and cooling technology.",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "Research and innovation"
+      ],
+      "registerId": "990508952436-36",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=990508952436-36",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-389995329101-55",
+      "tier": 2,
+      "acronym": "THIE",
+      "correctName": "Tea & Herbal Infusions Europe",
+      "distractors": [
+        "Tourisme Hydrologie Investisseurs pour l'Europe",
+        "Tourismus Handel Investoren für Europa",
+        "Tourismus Häfen Industrie für Europa"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€100,000 – €199,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Tea & Herbal Infusions Europe (THIE) is the European association representing the interests of producers and traders of tea (Camellia sinensis) and herbal infusions as well as extracts thereof in the EU.",
+      "interests": [
+        "Agriculture and rural development",
+        "Consumers",
+        "Customs",
+        "Environment"
+      ],
+      "registerId": "389995329101-55",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=389995329101-55",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-196866028527-63",
+      "tier": 2,
+      "acronym": "ACC",
+      "correctName": "Accurec Recycling GmbH",
+      "distractors": [
+        "Alliance Courtiers Comité",
+        "Alliance Conducteurs Conseil",
+        "Allianz Chemie Chemie"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€466,308",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "To implement a level playing field on battery recycling in EU.",
+      "interests": [
+        "Environment",
+        "International co-operation and development",
+        "Research and innovation",
+        "Transport"
+      ],
+      "registerId": "196866028527-63",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=196866028527-63",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-767074833115-89",
+      "tier": 2,
+      "acronym": "LK",
+      "correctName": "Luka Koper d.d.",
+      "distractors": [
+        "Liga und Keramik",
+        "League and Knowledge",
+        "Liga für Kredit"
+      ],
+      "hints": {
+        "country": "SLOVENIA",
+        "budgetBand": "€252,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "Offering port handling and storage operations on 12 specialized cargo terminals, handling almost any kind of goods, with emphasis on containers and Ro-Ro.",
+      "interests": [
+        "Borders and security",
+        "Climate action",
+        "Competition",
+        "Customs"
+      ],
+      "registerId": "767074833115-89",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=767074833115-89",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-986461048611-87",
+      "tier": 2,
+      "acronym": "NB",
+      "correctName": "Neuberger Berman Group LLC",
+      "distractors": [
+        "Numérique des Bijoutiers",
+        "Navigation pour Banque",
+        "Netzwerk für Banken"
+      ],
+      "hints": {
+        "country": "UNITED STATES",
+        "budgetBand": "€300,000 – €399,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "Founded in 1939, Neuberger Berman is a private, 100% independent, employee-owned investment manager.",
+      "interests": [
+        "Banking and financial services",
+        "Climate action",
+        "Economy, finance and the euro",
+        "Energy"
+      ],
+      "registerId": "986461048611-87",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=986461048611-87",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-749576852223-18",
+      "tier": 2,
+      "acronym": "PANSA",
+      "correctName": "Polska Agencja Żeglugi Powietrznej",
+      "distractors": [
+        "Partenariat Assurance Numérique et Semences Alliance",
+        "Partenariat Automobile pour Navigation Savoir Association",
+        "Pflege Aktien und Natur Solar Allianz"
+      ],
+      "hints": {
+        "country": "POLAND",
+        "budgetBand": "€947,217",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "Zapewnia w polskiej przestrzeni powietrznej służbę ruchu lotniczego oraz inne &#xd; służby żeglugi powietrznej: służbę łączności, służbę nawigacji, służbę dozorowania oraz służbę informacji lotniczej.",
+      "interests": [
+        "Research and innovation",
+        "Transport"
+      ],
+      "registerId": "749576852223-18",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=749576852223-18",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-212532896284-89",
+      "tier": 2,
+      "acronym": "IPE",
+      "correctName": "Instytut Polityki Energetycznej im. Ignacego Łukasiewicza",
+      "distractors": [
+        "Internationale Papier pour l'Europe",
+        "Initiative Pneumatiques pour l'Europe",
+        "Institut Pharmazie für Europa"
+      ],
+      "hints": {
+        "country": "POLAND",
+        "budgetBand": "€200,026",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Think tanks and research institutions"
+      },
+      "description": "Instytut Polityki Energetycznej im. Ignacego Łukasiewicza to fundacja typu think tank, której głównym celem jest analiza i wspieranie polityki energetycznej Polski i Europy.",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "212532896284-89",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=212532896284-89",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-098741148254-97",
+      "tier": 2,
+      "acronym": "NW",
+      "correctName": "NexWafe GmbH",
+      "distractors": [
+        "Netzwerk und Wissen",
+        "Network and Water",
+        "Netzwerk für Windkraft"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€365,985",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "NexWafe kommerzialisiert seine proprietäre Gas-to-Wafer Technologie zur Herstellung von Silizium-Wafern für die Photovoltaik Industrie.",
+      "interests": [
+        "Business and industry",
+        "Energy",
+        "Environment",
+        "Research and innovation"
+      ],
+      "registerId": "098741148254-97",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=098741148254-97",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-38526121292-88",
+      "tier": 3,
+      "acronym": "EFPIA",
+      "correctName": "European Federation of Pharmaceutical Industries and Associations",
+      "distractors": [
+        "European Furniture Patients for Importers Academy",
+        "European Footwear Packaging of Inventors Association",
+        "European Forestry Publishers and Inventors Association"
+      ],
+      "hints": {
+        "country": "LUXEMBOURG",
+        "budgetBand": "€10,000 – €24,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "EFPIA represents the biopharmaceutical industry operating in Europe.",
+      "interests": [
+        "Budget",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "38526121292-88",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=38526121292-88",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-018778010447-60",
+      "tier": 3,
+      "acronym": "FERMA",
+      "correctName": "Federation of European Risk Management Associations",
+      "distractors": [
+        "Föderation Europäische und Rente Metall Allianz",
+        "Fondation Européenne des Renouvelables Métallurgie Alliance",
+        "Fédération Européenne Routes pour Métallurgie Association"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "FERMA’s vision is of “a world where risk management is embedded in the business model and culture of organisations”.",
+      "interests": [
+        "Banking and financial services",
+        "Business and industry",
+        "Competition",
+        "Consumers"
+      ],
+      "registerId": "018778010447-60",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=018778010447-60",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-6025320863-10",
+      "tier": 3,
+      "acronym": "ETRMA",
+      "correctName": "European Tyre & Rubber Manufacturers' Association",
+      "distractors": [
+        "Entreprises Travailleurs Recyclage et Métallurgie Alliance",
+        "Entreprises Turbines Renouvelables et Maritime Association",
+        "Entreprises Tourisme pour Retraite Métallurgie Alliance"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€18,528",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "The European Tyre & Rubber Manufacturers Association (ETRMA) represents 14 corporate members whose global sales account for 70% of the worldwide tyre market, including 8 of the top 10 industry leaders.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Consumers",
+        "Customs"
+      ],
+      "registerId": "6025320863-10",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=6025320863-10",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-74989093163-18",
+      "tier": 3,
+      "acronym": "EBI",
+      "correctName": "European Boating Industry",
+      "distractors": [
+        "European Brewers Initiative",
+        "Europäische Beschäftigung Institut",
+        "European Brewers International"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€17,172",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "European Boating Industry (EBI) represents the recreational boating industry in Europe.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Consumers",
+        "Customs"
+      ],
+      "registerId": "74989093163-18",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=74989093163-18",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-942560116264-61",
+      "tier": 3,
+      "acronym": "FINAT",
+      "correctName": "Féderation INternationale des fabricants et transformateurs d'Adhésifs et Thermocollants sur papiers et autres supports",
+      "distractors": [
+        "Föderation Investoren und Netze Aktien Transport",
+        "Fondation Ingénieurs pour Nucléaire Agriculture Turbines",
+        "Forum Industrie et Navigation Automobile Textiles"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€10,000 – €24,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "FINAT is the European association for the self-adhesive label industry.",
+      "interests": [
+        "Business and industry",
+        "Environment",
+        "Food safety"
+      ],
+      "registerId": "942560116264-61",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=942560116264-61",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-36546161539-21",
+      "tier": 3,
+      "acronym": "EUWEP",
+      "correctName": "European Union Of Wholesale with Eggs, Egg Products and Poultry and Game",
+      "distractors": [
+        "Europäische Universitäten Winzer für Europäischer Papier",
+        "European Underwriters Waste and Engineers Platform",
+        "European Universities Workers for Education Platform"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "To represent the interests of the EU egg sector in discussions with EU institutions",
+      "interests": [
+        "Agriculture and rural development",
+        "Environment",
+        "Food safety",
+        "Trade"
+      ],
+      "registerId": "36546161539-21",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=36546161539-21",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-351783047867-48",
+      "tier": 3,
+      "acronym": "ETAD",
+      "correctName": "Ecological and Toxicological Association of Dyes and Organic Pigments Manufacturers",
+      "distractors": [
+        "Établissements Turbines et Assurance Direction",
+        "Entreprises Transports pour Assainissement Délégation",
+        "European Trade and Agriculture Dentists"
+      ],
+      "hints": {
+        "country": "SWITZERLAND",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "We represent an international group of international manufacturers in all matters regarding colorants and provide scientific information on the ecological and toxicological properties of these product",
+      "interests": [
+        "Consumers",
+        "Customs",
+        "Environment",
+        "Food safety"
+      ],
+      "registerId": "351783047867-48",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=351783047867-48",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-14130436110-87",
+      "tier": 3,
+      "acronym": "IFRA",
+      "correctName": "International Fragrance Association",
+      "distractors": [
+        "Institut Fruits pour Recyclage Alliance",
+        "Initiative Fleisch für Rente Allianz",
+        "Initiative Fahrzeuge und Reifen Arbeitsgemeinschaft"
+      ],
+      "hints": {
+        "country": "SWITZERLAND",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2024–2025",
+        "category": "Trade and business associations"
+      },
+      "description": "In 1973 the global fragrance industry came together to form a new international association.&#xd; The purpose of the Association is to serve and advance the collective interests of the fragrance indus",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Competition",
+        "Consumers"
+      ],
+      "registerId": "14130436110-87",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=14130436110-87",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-00770563312-18",
+      "tier": 3,
+      "acronym": "ISOPA",
+      "correctName": "European Diisocyanate and Polyol Producers Association",
+      "distractors": [
+        "International Scientists Offshore of Power Academy",
+        "Initiative Semences Opticiens pour Pêche Association",
+        "Institut Sidérurgie pour Offshore Papier Alliance"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "ISOPA is the European trade association for producers of diisocyanates and polyols - the main building blocks of polyurethanes.&#xd; &#xd; * ISOPA promotes the highest standards of best practice in th",
+      "interests": [
+        "Business and industry",
+        "Employment and social affairs",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "00770563312-18",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=00770563312-18",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-126293811245-87",
+      "tier": 3,
+      "acronym": "EFCC",
+      "correctName": "European Federation for Construction Chemicals",
+      "distractors": [
+        "Entreprises Fruits pour Compost Coalition",
+        "European Footwear of Chemistry Council",
+        "Entreprises Fruits et Charbon Conseil"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€65,690",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "The European Federation for Construction Chemicals (EFCC) represents construction chemical companies and associations across Europe.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Competition",
+        "Digital economy and society"
+      ],
+      "registerId": "126293811245-87",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=126293811245-87",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-00086317186-42",
+      "tier": 3,
+      "acronym": "PGEU",
+      "correctName": "Pharmaceutical Group of the European Union",
+      "distractors": [
+        "Partenariat Gaz pour Européen Union",
+        "Plateforme Gaz et Européenne Union",
+        "Papier Geld und Europäische Union"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€4,562",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Pharmaceutical Group of the European Union (PGEU) is the European association representing community pharmacists.",
+      "interests": [
+        "Public health"
+      ],
+      "registerId": "00086317186-42",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=00086317186-42",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-6284937371-73",
+      "tier": 3,
+      "acronym": "EUROMOT",
+      "correctName": "European Association of Internal Combustion Engine and Alternative Powertrain Manufacturers",
+      "distractors": [
+        "Entreprises Universités et Routes Offshore Médias Opticiens Travail",
+        "Europäische Universitäten Recycling Obst Milch und Obst Textilien",
+        "Europäische Universitäten Recycling Obst Medizin und Obst Textilien"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "The European Association of Internal Combustion Engine and Alternative Powertrain Manufacturers – EUROMOT – is a membership association.&#xd; &#xd; We are committed to promoting the central role of th",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Competition",
+        "Digital economy and society"
+      ],
+      "registerId": "6284937371-73",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=6284937371-73",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-914379851614-15",
+      "tier": 3,
+      "acronym": "EUMA",
+      "correctName": "European Mountaineering Associations",
+      "distractors": [
+        "European Underwriters and Meat Alliance",
+        "Europäische Umwelt und Medien Arbeitsgemeinschaft",
+        "Établissements Universités et Métallurgie Alliance"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€60,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "The purpose of EUMA consists in the promotion of sustainable mountaineering and sustainable development of mountain regions.",
+      "interests": [
+        "Agriculture and rural development",
+        "Climate action",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "914379851614-15",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=914379851614-15",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-856201551367-02",
+      "tier": 3,
+      "acronym": "CAE",
+      "correctName": "Culture Action Europe",
+      "distractors": [
+        "Confederation Actuaries for Europe",
+        "Committee Academies for Europe",
+        "Conseil Automobile pour l'Europe"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€21,816",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Culture Action Europe (CAE) is a major European network of cultural organisations, artists, activists, academics and policy-makers.",
+      "interests": [
+        "Budget",
+        "Climate action",
+        "Communication",
+        "Culture"
+      ],
+      "registerId": "856201551367-02",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=856201551367-02",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-574106051229-09",
+      "tier": 3,
+      "acronym": "DSLS",
+      "correctName": "Danish Society for a Living Sea",
+      "distractors": [
+        "Dairy Students and Labour Science",
+        "Drivers Scientists and Learning Students",
+        "Délégation Santé pour Logistique Société"
+      ],
+      "hints": {
+        "country": "DENMARK",
+        "budgetBand": "€57,632",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Levende Hav virker for et hav, der ikke er forurenet.&#xd; Vi ønsker at bevare havets artsmangfoldighed.",
+      "interests": [
+        "Maritime affairs and fisheries"
+      ],
+      "registerId": "574106051229-09",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=574106051229-09",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-480744430145-52",
+      "tier": 3,
+      "acronym": "IGV",
+      "correctName": "Industriegaseverband e.V.",
+      "distractors": [
+        "Institute Guilds Vocational",
+        "International Grain Veterinary",
+        "Institut Gaz Vétérinaires"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€10,000 – €24,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "Der Industriegaseverband (IGV) fördert die Sicherheit, den Umweltschutz und die Technik bei der Herstellung und dem Umgang mit Industriegasen.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "480744430145-52",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=480744430145-52",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-881610623760-12",
+      "tier": 3,
+      "acronym": "DG",
+      "correctName": "Deutsche Glasfaser Holding GmbH",
+      "distractors": [
+        "Dairy and Guilds",
+        "Drivers for Grain",
+        "Délégation pour Gaz"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "Die Unternehmensgruppe Deutsche Glasfaser plant, baut und betreibt hauptsächlich anbieteroffene Glasfaser-Direktanschlüsse für Privathaushalte und Unternehmen.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Communication",
+        "Competition"
+      ],
+      "registerId": "881610623760-12",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=881610623760-12",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-312451244254-86",
+      "tier": 3,
+      "acronym": "FEACO",
+      "correctName": "Fédération Européenne des Associations de Conseil en Organisation",
+      "distractors": [
+        "Federation European for Accounting Cooperatives Observatory",
+        "Foundation European Academies and Construction Organisation",
+        "Fédération Européenne pour Automobile Coopératives Organisation"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€10,000 – €24,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "FEACO, the European Federation of Management Consulting Associations is a non-profit organization established in 1960.",
+      "interests": [
+        "Banking and financial services",
+        "Budget",
+        "Business and industry",
+        "Climate action"
+      ],
+      "registerId": "312451244254-86",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=312451244254-86",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-438257432313-42",
+      "tier": 3,
+      "acronym": "EER",
+      "correctName": "European Energy Retailers - Network of Independent Energy and Solution Providers",
+      "distractors": [
+        "European Employers Roundtable",
+        "European Education Roundtable",
+        "Entreprises Environnement Réseau"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "To achieve a well-functioning retail energy market, new suppliers and service providers must be able to enter into and compete in the market on equal terms.",
+      "interests": [
+        "Climate action",
+        "Competition",
+        "Consumers",
+        "Digital economy and society"
+      ],
+      "registerId": "438257432313-42",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=438257432313-42",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-941267024234-43",
+      "tier": 3,
+      "acronym": "EuHPN",
+      "correctName": "Stichting EU-Health Property Network",
+      "distractors": [
+        "European Universities for Hydrology Pensions Network",
+        "European Universities Health and Poultry Network",
+        "Entreprises Universités des Hôpitaux Patients Nutrition"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Our aim is to promote better standards and more effective investment in, and management of, health property throughout the EU, by using our network capability to enable members to pool and share knowl",
+      "interests": [
+        "Climate action",
+        "Digital economy and society",
+        "Energy",
+        "Environment"
+      ],
+      "registerId": "941267024234-43",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=941267024234-43",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-204613612418-94",
+      "tier": 3,
+      "acronym": "APG",
+      "correctName": "Austrian Power Grid AG",
+      "distractors": [
+        "Association Plastics Group",
+        "Academy Poultry Group",
+        "Association Pharmacie Groupe"
+      ],
+      "hints": {
+        "country": "AUSTRIA",
+        "budgetBand": "€93,860",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "Die Austrian Power Grid AG (APG) ist Österreichs Übertragungsnetzbetreiber und sorgt mit einem Team von mehr als 800 Spezialistinnen und Spezialisten und in enger Zusammenarbeit mit den Verteilernetzb",
+      "interests": [
+        "Agriculture and rural development",
+        "Budget",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "204613612418-94",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=204613612418-94",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-099062139413-13",
+      "tier": 3,
+      "acronym": "UNIM",
+      "correctName": "Union Nationale des Industries de Manutention",
+      "distractors": [
+        "Union Nurses and Investors Media",
+        "Union Nutrition des Infirmières Mouvement",
+        "Union Nature of Insurance Mining"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2023–2024",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "UNIM represents the interests of a large variety of terminal operators and stevedoring companies performing operations and carrying out activities over terminals in the french seaports.",
+      "interests": [
+        "Competition",
+        "Economy, finance and the euro",
+        "Employment and social affairs",
+        "Environment"
+      ],
+      "registerId": "099062139413-13",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=099062139413-13",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-009543351056-37",
+      "tier": 3,
+      "acronym": "PK ČR",
+      "correctName": "Potravinářská komora České republiky",
+      "distractors": [
+        "Platform Knowledge Roundtable",
+        "Papier Keramik Rat",
+        "Platform Keels Roundtable"
+      ],
+      "hints": {
+        "country": "CZECH REPUBLIC",
+        "budgetBand": "€8,641",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "Ochrana a reprezentace zájmů podnikatelských subjektů českého potravinářského průmyslu v souladu se zákonem č.",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "009543351056-37",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=009543351056-37",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-541453110746-37",
+      "tier": 3,
+      "acronym": "ECA",
+      "correctName": "European Casino Association",
+      "distractors": [
+        "European Cooperatives Alliance",
+        "European Coal Academy",
+        "Entreprises Compost Association"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "The ECA represents licensed land-based casinos in Europe, with 29 member countries and over 60,000 direct employees supporting local economies across Europe.",
+      "interests": [
+        "Competition",
+        "Consumers",
+        "Culture",
+        "Culture and media"
+      ],
+      "registerId": "541453110746-37",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=541453110746-37",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-431655212354-82",
+      "tier": 3,
+      "acronym": "EMSP",
+      "correctName": "European Multiple Sclerosis Platform",
+      "distractors": [
+        "European Mining and Savings Platform",
+        "European Meat for Scientists Platform",
+        "Entreprises Médecins pour Santé Partenariat"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€36,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "EMSP is the umbrella organisation representing 43 national member societies from 37 European countries.",
+      "interests": [
+        "Budget",
+        "Communication",
+        "Consumers",
+        "Digital economy and society"
+      ],
+      "registerId": "431655212354-82",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=431655212354-82",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-550212547331-58",
+      "tier": 3,
+      "acronym": "BiHU",
+      "correctName": "Buergerinitiative fuer Habitat- und Umweltschutz",
+      "distractors": [
+        "Bureau Installers for Health Union",
+        "Bureau Infirmières des Hôpitaux Union",
+        "Board Investors of Hauliers Union"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€15,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Die Bürgerinitiative für Habitat- und Umweltschutz, BiHU VoG ist eine unabhängige, gemeinnützige Organisation, die gewaltfreie, kreative Organisationstrukturen nutzt, um Umweltprobleme und deren Ursac",
+      "interests": [
+        "Climate action",
+        "Environment",
+        "Youth"
+      ],
+      "registerId": "550212547331-58",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=550212547331-58",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-091317151539-15",
+      "tier": 3,
+      "acronym": "CASD",
+      "correctName": "Coaliția pentru Apărarea Statului de Drept",
+      "distractors": [
+        "Confederation Actuaries and Savings Data",
+        "Committee Academies for Scientists Digital",
+        "Conseil Automobile pour Santé Direction"
+      ],
+      "hints": {
+        "country": "ROMANIA",
+        "budgetBand": "€1,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "- susținerea, promovarea, afirmarea și apărarea democrației, a statului de drept, a drepturilor și libertăților fundamentale ale omului, eficientizarea sistemului judiciar;&#xd; - monitorizarea cazuri",
+      "interests": [
+        "Agriculture and rural development",
+        "Banking and financial services",
+        "Borders and security",
+        "Budget"
+      ],
+      "registerId": "091317151539-15",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=091317151539-15",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-347204912066-34",
+      "tier": 3,
+      "acronym": "I.R.C.E.",
+      "correctName": "Institut de Recherche et de Communication sur l'Europe",
+      "distractors": [
+        "Institute Retailers Cooperatives for Europe",
+        "International Research Construction for Europe",
+        "Institut Rail Compost pour l'Europe"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€40,346",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "A travers les mots de recherche et de communication, l’IRCE se doit d’entretenir plusieurs types des missions : d’une part pédagogiques pour mieux faire comprendre au grand public et aux entreprises l",
+      "interests": [
+        "Agriculture and rural development",
+        "Borders and security",
+        "Budget",
+        "Business and industry"
+      ],
+      "registerId": "347204912066-34",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=347204912066-34",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-310169151907-62",
+      "tier": 3,
+      "acronym": "IGBC",
+      "correctName": "Irish Green Building Council",
+      "distractors": [
+        "Institute Guilds and Brick Coalition",
+        "International Grain for Brewers Committee",
+        "Institut Gaz des Brasseurs Coalition"
+      ],
+      "hints": {
+        "country": "IRELAND",
+        "budgetBand": "€20,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Provide a source of leadership for sustainability and quality in the built environment&#xd; Promote and assist in the provision of credible metrics for measuring progress towards the end goal of susta",
+      "interests": [
+        "Climate action",
+        "Communication",
+        "Education and training",
+        "Energy"
+      ],
+      "registerId": "310169151907-62",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=310169151907-62",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-245121919701-54",
+      "tier": 3,
+      "acronym": "ELF",
+      "correctName": "Stichting European Lawyers Foundation",
+      "distractors": [
+        "European Labour Forum",
+        "European Learning Foundation",
+        "Entreprises Logistique Fédération"
+      ],
+      "hints": {
+        "country": "NETHERLANDS",
+        "budgetBand": "€54,000",
+        "budgetKind": "absolute",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Foundation shall promote access to justice, training of lawyers, activities relating to the exercise of the profession of lawyer, the rule of law and legal services and substantive developments in",
+      "interests": [
+        "Consumers",
+        "Education and training",
+        "External relations",
+        "International co-operation and development"
+      ],
+      "registerId": "245121919701-54",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=245121919701-54",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-836344126190-40",
+      "tier": 3,
+      "acronym": "VetIre",
+      "correctName": "Veterinary Ireland",
+      "distractors": [
+        "Vétérinaires Épargne et Textiles Infirmières Rail pour l'Europe",
+        "Vereinigung Europäischer Transport und Ingenieure Rente für Europa",
+        "Vétérinaires Environnement et Tourisme Infirmières Retraite pour l'Europe"
+      ],
+      "hints": {
+        "country": "IRELAND",
+        "budgetBand": "< €10,001",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade unions and professional associations"
+      },
+      "description": "The role of Veterinary Ireland is to represent veterinary practitioners in Ireland and to facilitate the veterinary profession in its commitment to improving the health and welfare of the animals unde",
+      "interests": [
+        "Agriculture and rural development",
+        "Education and training",
+        "Environment",
+        "Food safety"
+      ],
+      "registerId": "836344126190-40",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=836344126190-40",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-317702620849-11",
+      "tier": 3,
+      "acronym": "FAPPR",
+      "correctName": "The Forum of Professional Farmers and Processors from Romania",
+      "distractors": [
+        "Federation Actuaries for Patients Pensions Roundtable",
+        "Foundation Academies Poultry and Poultry Roundtable",
+        "Fédération Automobile pour Pharmacie Patients Réseau"
+      ],
+      "hints": {
+        "country": "ROMANIA",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "FAPPR is a professional association of farmers working surfaces between 50 and 50,000 ha but also representatives of the professional chain of corn in Romania.",
+      "interests": [
+        "Agriculture and rural development",
+        "Budget",
+        "Climate action",
+        "Economy, finance and the euro"
+      ],
+      "registerId": "317702620849-11",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=317702620849-11",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-523971351072-42",
+      "tier": 3,
+      "acronym": "MT",
+      "correctName": "MAIRE0 Group - NextChem",
+      "distractors": [
+        "Meat and Trade",
+        "Maritime for Training",
+        "Mouvement pour Tourisme"
+      ],
+      "hints": {
+        "country": "ITALY",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "MAIRE S.p.A. leads a technology and engineering group that develops and implements innovative solutions to enable the Energy Transition.",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "Environment",
+        "Institutional affairs"
+      ],
+      "registerId": "523971351072-42",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=523971351072-42",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-435625035072-54",
+      "tier": 3,
+      "acronym": "ECC",
+      "correctName": "Eurovent Certita Certification",
+      "distractors": [
+        "European Cooperatives Committee",
+        "European Coal Coalition",
+        "Entreprises Compost Confédération"
+      ],
+      "hints": {
+        "country": "FRANCE",
+        "budgetBand": "€10,000 – €24,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "Founded in 1993, Eurovent Certita Certification is a leading independent certification company in the field of third-party product performance certification for Heating, Ventilation, Air Conditioning",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "Research and innovation"
+      ],
+      "registerId": "435625035072-54",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=435625035072-54",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-047721050470-59",
+      "tier": 3,
+      "acronym": "OHPF",
+      "correctName": "Oxford Health Policy Forum CIC",
+      "distractors": [
+        "Organisation Health and Patients Foundation",
+        "Observatory Hauliers for Poultry Foundation",
+        "Observatoire Hôpitaux pour Pharmacie Forum"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "< €10,001",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Oxford Health Policy Forum (OHPF) is a UK Community Interest Company (its means a non for profit) that calls for policy changes that aim to achieve the best possible outcomes for people living with li",
+      "interests": [
+        "Employment and social affairs",
+        "Public health",
+        "Research and innovation"
+      ],
+      "registerId": "047721050470-59",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=047721050470-59",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-078270512631-90",
+      "tier": 3,
+      "acronym": "VUT",
+      "correctName": "Verband unabhängiger Musikunternehmer*innen e. V.",
+      "distractors": [
+        "Vocational Universities Trade",
+        "Vehicle Universities Training",
+        "Vétérinaires Universités Tourisme"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "< €10,001",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Trade and business associations"
+      },
+      "description": "Wir geben den unabhängigen Musikunternehmer*innen Deutschlands eine Stimme.",
+      "interests": [
+        "Culture",
+        "Culture and media",
+        "Digital economy and society",
+        "Justice and fundamental rights"
+      ],
+      "registerId": "078270512631-90",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=078270512631-90",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-337639131420-09",
+      "tier": 3,
+      "acronym": "IMC",
+      "correctName": "Investment Migration Council",
+      "distractors": [
+        "Institute Mining Committee",
+        "International Meat Coalition",
+        "Institut Médecins Confédération"
+      ],
+      "hints": {
+        "country": "SWITZERLAND",
+        "budgetBand": "< €10,001",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Trade and business associations"
+      },
+      "description": "The Investment Migration Council (IMC) is the worldwide association for investor migration, bringing together the leading stakeholders in the field and giving the industry a voice.",
+      "interests": [
+        "Borders and security",
+        "Education and training",
+        "European neighbourhood policy",
+        "International co-operation and development"
+      ],
+      "registerId": "337639131420-09",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=337639131420-09",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-307843452222-36",
+      "tier": 3,
+      "acronym": "PoTSDys",
+      "correctName": "PoTS und andere Dysautonomien e.V.",
+      "distractors": [
+        "Platform Opticians Trade Science and Data Youth Scientists",
+        "Platform Offshore of Training Science Dairy Youth Students",
+        "Platform Offshore Transports Sanitation and Data Youth Sanitation"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€20,679",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "Der Verein „PoTS und andere Dysautonomien e.V.“ widmet sich der Aufklärung und Unterstützung von Patienten, die unter Dysautonomie-Erkrankungen wie PoTS leiden.",
+      "interests": [
+        "Public health",
+        "Research and innovation",
+        "Youth"
+      ],
+      "registerId": "307843452222-36",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=307843452222-36",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-121848610166-52",
+      "tier": 3,
+      "acronym": "EWA",
+      "correctName": "European Water Association",
+      "distractors": [
+        "European Wine Academy",
+        "Europäische Werften Allianz",
+        "European Wind Academy"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€50,000 – €99,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The European Water Association is an independent non-governmental and non-profit making organisation promoting the sustainable and improved management of the total water cycle and hence the environmen",
+      "interests": [
+        "Agriculture and rural development",
+        "Budget",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "121848610166-52",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=121848610166-52",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-624421515921-72",
+      "tier": 3,
+      "acronym": "ARC",
+      "correctName": "Airport Regions Council",
+      "distractors": [
+        "Association Retailers Committee",
+        "Academy Research Coalition",
+        "Association Rail Confédération"
+      ],
+      "hints": {
+        "country": "BELGIUM",
+        "budgetBand": "€14,000",
+        "budgetKind": "absolute",
+        "financialYear": "2023",
+        "category": "Professional consultancies"
+      },
+      "description": "The Airport Regions Council (ARC) is an association of regional and local authorities across Europe with an international airport situated within or near their territory.",
+      "interests": [
+        "Business and industry",
+        "Climate action",
+        "Environment",
+        "Regional policy"
+      ],
+      "registerId": "624421515921-72",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=624421515921-72",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-536304526255-41",
+      "tier": 3,
+      "acronym": "ODG",
+      "correctName": "OILES Deutschland GmbH",
+      "distractors": [
+        "Organisation Digital Group",
+        "Observatory Dairy Group",
+        "Observatoire Dentistes Groupe"
+      ],
+      "hints": {
+        "country": "GERMANY",
+        "budgetBand": "€10,000 – €24,999",
+        "budgetKind": "range",
+        "financialYear": "2024",
+        "category": "Companies & groups"
+      },
+      "description": "Development and Production of plain bearing applications for a wide application range.",
+      "interests": [
+        "Business and industry",
+        "Energy",
+        "Environment",
+        "International co-operation and development"
+      ],
+      "registerId": "536304526255-41",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=536304526255-41",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-238600149617-31",
+      "tier": 3,
+      "acronym": "WCCN",
+      "correctName": "Warsaw Collaboration Cluster Network",
+      "distractors": [
+        "Workers Cooperatives and Crafts Network",
+        "Wind Construction and Cosmetics Network",
+        "Water Circular of Compost Network"
+      ],
+      "hints": {
+        "country": "POLAND",
+        "budgetBand": "< €10,001",
+        "budgetKind": "range",
+        "financialYear": "2024–2025",
+        "category": "Other organisations, public or mixed entities"
+      },
+      "description": "To lead in green transformation&#xd; To support and implement digital transformation&#xd; To build resilience",
+      "interests": [
+        "Agriculture and rural development",
+        "Business and industry",
+        "Climate action",
+        "Communication"
+      ],
+      "registerId": "238600149617-31",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=238600149617-31",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-268508011364-70",
+      "tier": 3,
+      "acronym": "SUT",
+      "correctName": "Hyresgästföreningen / The Swedish Union of Tenants",
+      "distractors": [
+        "Sanitation Universities Trade",
+        "Students Universities Training",
+        "Syndicat Universités Tourisme"
+      ],
+      "hints": {
+        "country": "SWEDEN",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Non-governmental organisations, platforms and networks and similar"
+      },
+      "description": "The Swedish Union of Tenants: Our fundamental principles&#xd; &#xd; Our work is devoted to making sure everyone has the right to good housing at affordable cost.&#xd; &#xd; We promote better housing",
+      "interests": [
+        "Banking and financial services",
+        "Business and industry",
+        "Climate action",
+        "Competition"
+      ],
+      "registerId": "268508011364-70",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=268508011364-70",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-792582251112-15",
+      "tier": 3,
+      "acronym": "NEP",
+      "correctName": "Nordic Energy Partners OÜ",
+      "distractors": [
+        "Network European Platform",
+        "Nutrition Environnement Plateforme",
+        "Nucléaire Élevage Partenariat"
+      ],
+      "hints": {
+        "country": "ESTONIA",
+        "budgetBand": "€25,000 – €49,999",
+        "budgetKind": "range",
+        "financialYear": "2023",
+        "category": "Companies & groups"
+      },
+      "description": "Our organisation is one of the most experienced companies in a biomass fuel industry.",
+      "interests": [
+        "Climate action",
+        "Energy",
+        "International co-operation and development",
+        "Trade"
+      ],
+      "registerId": "792582251112-15",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=792582251112-15",
+      "snapshotDate": "2025-06-22"
+    },
+    {
+      "id": "q-251127225497-22",
+      "tier": 3,
+      "acronym": "ADE",
+      "correctName": "The Association for Decentralised Energy",
+      "distractors": [
+        "Association Digital for Europe",
+        "Academy Dairy for Europe",
+        "Association Dentistes pour l'Europe"
+      ],
+      "hints": {
+        "country": "UNITED KINGDOM",
+        "budgetBand": "< €10,001",
+        "budgetKind": "range",
+        "financialYear": "2024–2025",
+        "category": "Trade and business associations"
+      },
+      "description": "The ADE is the UK voice for a cost effective efficient, low carbon, user-led energy system; a market in which decentralised energy can flourish.&#xd; &#xd; With over 140 members we bring together inte",
+      "interests": [
+        "Climate action",
+        "Environment",
+        "Single market"
+      ],
+      "registerId": "251127225497-22",
+      "registerUrl": "https://transparency-register.europa.eu/search-register-or-update/organisation-detail_en?id=251127225497-22",
+      "snapshotDate": "2025-06-22"
+    }
+  ]
+}
