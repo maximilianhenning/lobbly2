@@ -63,6 +63,7 @@ export function parseOdp(file) {
       ? [...interests.matchAll(/<interest>\s*<name>([^<]+)<\/name>/g)].map((m) => decodeEntities(m[1]))
       : [];
     const goals = textOf(b, 'goals');
+    const registrationDate = textOf(b, 'registrationDate');
     return {
       registerId: textOf(b, 'identificationCode'),
       name: textOf(b, 'originalName'),
@@ -74,6 +75,7 @@ export function parseOdp(file) {
       interests: interestNames,
       cost: costOf(b),
       financialYear: financialYearOf(b),
+      registrationDate: registrationDate ? registrationDate.slice(0, 4) : null,
     };
   });
   return {
