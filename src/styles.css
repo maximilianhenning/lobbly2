@@ -123,7 +123,6 @@ select:focus-visible, .btn:focus-visible, .answer-btn:focus-visible, a:focus-vis
 
 
 .options-label { margin: 0.3em 0 0.2em; font-weight: 600; text-align: center; }
-.key-hint { font-weight: 400; }
 
 .answers { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0.3em 0 0; }
 .answer-btn {

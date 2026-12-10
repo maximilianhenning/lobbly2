@@ -102,7 +102,7 @@ function questionScreen(): string {
       <p class="org-name ${nameSizeClass(q.name)}">${esc(q.name)}</p>
     </div>
     ${showReveal ? revealPanel() : `
-      <p class="options-label" id="options-label">${t(lang, 'card.question')} <span class="muted key-hint">${t(lang, 'card.keyHint')}</span></p>
+      <p class="options-label" id="options-label">${t(lang, 'card.question')}</p>
       <div class="answers" role="group" aria-labelledby="options-label">
         <button class="answer-btn answer-fake" data-choice="fake" aria-keyshortcuts="ArrowLeft">${t(lang, 'card.fake')} <span class="key">←</span></button>
         <button class="answer-btn answer-real" data-choice="real" aria-keyshortcuts="ArrowRight">${t(lang, 'card.real')} <span class="key">→</span></button>
