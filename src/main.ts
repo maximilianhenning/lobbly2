@@ -12,7 +12,7 @@ let lang: Lang = (localStorage.getItem('lobbly.lang') as Lang) || 'en';
 let deadlineMode = false;
 let proMode = false;
 let state: RunState | null = null;
-let revealResult: { correct: boolean; gained: number; chosen: Answer | null } | null = null;
+let revealResult: { correct: boolean; gained: number } | null = null;
 let stats = loadStats();
 let hintRevealed = false;
 let deadlineTimer: number | null = null;
@@ -140,7 +140,7 @@ function revealPanel(): string {
   const rq = state.order[state.index - 1];
   const q = rq?.question;
   if (!q) return '';
-  const { correct, gained, chosen } = revealResult;
+  const { correct, gained } = revealResult;
   const real = q.answer === 'real';
   const details = real ? `
     <p class="reveal-real-since">${esc(q.registeredSince ? t(lang, 'reveal.realSince', { year: q.registeredSince }) : '')}</p>
@@ -165,7 +165,6 @@ function revealPanel(): string {
       <span>${correct ? t(lang, 'reveal.correct') : t(lang, 'reveal.wrong')}</span>
       ${correct ? `<span class="gained">${t(lang, 'reveal.gained', { n: gained })}</span>` : ''}
     </p>
-    ${!correct && chosen ? `<p class="chosen muted">${t(lang, 'reveal.youSaid', { choice: kindLabel(chosen) })}</p>` : ''}
     <p class="reveal-kind ${real ? 'kind-real' : 'kind-fake'}">${real ? t(lang, 'reveal.realTitle') : t(lang, 'reveal.fakeTitle')}</p>
     <button class="btn primary" id="next">${t(lang, 'reveal.continue')}</button>
     ${details}
@@ -316,7 +315,7 @@ function submitAnswer(choice: Answer) {
   stopDeadline();
   const res = answer(state, choice);
   state = res.state;
-  revealResult = { correct: res.correct, gained: res.gained, chosen: choice };
+  revealResult = { correct: res.correct, gained: res.gained };
   render();
 }
 

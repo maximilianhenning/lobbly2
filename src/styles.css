@@ -179,7 +179,6 @@ select:focus-visible, .btn:focus-visible, .answer-btn:focus-visible, .hint-revea
 .verdict-correct { color: var(--ok); }
 .verdict-wrong { color: var(--bad); }
 .gained { color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
-.chosen { margin: 0 0 0.6em; }
 
 .reveal-kind { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; margin: 0.2em 0 0.5em; }
 .kind-real { color: var(--eu-blue); }
