@@ -48,7 +48,6 @@ export function mulberry32(seed: number): () => number {
 
 export const QUESTIONS_PER_RUN = 20;
 export const CORRECT_BASE = 100;
-export const HINT_COST = 25;
 export const STREAK_STEP = 25;
 export const STREAK_CAP = 150;
 export const LIVES = 3;

@@ -1,8 +1,8 @@
 import './styles.css';
 import { t, fmtDate, LANGS, type Lang } from './i18n';
 import {
-  questionBank, startRun, answer, kindBreakdown, LIVES, DEADLINE_SECONDS, HINT_COST,
-  type RunState, type Answer, type Question,
+  questionBank, startRun, answer, kindBreakdown, LIVES, DEADLINE_SECONDS,
+  type RunState, type Answer,
 } from './game';
 import { loadStats, recordRun, saveStats } from './storage';
 
@@ -10,11 +10,9 @@ const app = document.querySelector<HTMLDivElement>('#app')!;
 
 let lang: Lang = (localStorage.getItem('lobbly.lang') as Lang) || 'en';
 let deadlineMode = false;
-let proMode = false;
 let state: RunState | null = null;
 let revealResult: { correct: boolean; gained: number } | null = null;
 let stats = loadStats();
-let hintRevealed = false;
 let deadlineTimer: number | null = null;
 let deadlineRemaining = DEADLINE_SECONDS;
 let runRecorded = false;
@@ -68,10 +66,6 @@ function homeScreen(): string {
         <input type="checkbox" id="deadline" ${deadlineMode ? 'checked' : ''}>
         <span>${t(lang, 'app.deadline')}</span>
       </label>
-      <label class="mode-toggle">
-        <input type="checkbox" id="pro" ${proMode ? 'checked' : ''}>
-        <span>${t(lang, 'app.pro')}</span>
-      </label>
     </div>
     <button class="btn primary" id="start">${t(lang, 'app.start')}</button>
     <div class="stats-box">
@@ -107,7 +101,6 @@ function questionScreen(): string {
     </header>
     <div class="org-block">
       <p class="org-name ${nameSizeClass(q.name)}">${esc(q.name)}</p>
-      ${hintBlock(q)}
     </div>
     ${showReveal ? revealPanel() : `
       <p class="options-label" id="options-label">${t(lang, 'card.question')} <span class="muted key-hint">${t(lang, 'card.keyHint')}</span></p>
@@ -118,22 +111,6 @@ function questionScreen(): string {
       ${state.mode === 'deadline' ? `<div class="deadline"><div class="deadline-bar" style="width:${(deadlineRemaining / DEADLINE_SECONDS) * 100}%"></div><span>${deadlineRemaining}${t(lang, 'card.deadlineLeft')}</span></div>` : ''}
     `}
   </section>`;
-}
-
-function hintBlock(q: Question): string {
-  if (state?.pro) return `<p class="muted small hint-penalty">${t(lang, 'card.proMode')}</p>`;
-  if (revealResult !== null) return '';
-  if (hintRevealed) {
-    return `
-      <table class="hints" aria-label="${t(lang, 'card.hint')}">
-        <tr><th>${t(lang, 'card.hint')}</th><td>${esc(q.sector)} · ${esc(q.country)}</td></tr>
-      </table>`;
-  }
-  return `
-      <table class="hints" aria-label="${t(lang, 'card.hint')}">
-        <tr><th>${t(lang, 'card.hint')}</th><td><button class="hint-reveal" data-hint="sector-country" aria-label="${t(lang, 'card.revealHint')} — ${t(lang, 'card.hint')} (−${HINT_COST})">•••••</button></td></tr>
-      </table>
-      <p class="muted small hint-penalty">${t(lang, 'card.hintPenalty', { n: HINT_COST })}</p>`;
 }
 
 function revealPanel(): string {
@@ -247,7 +224,6 @@ function render() {
 function wireHome() {
   document.getElementById('lang')?.addEventListener('change', (e) => setLang((e.target as HTMLSelectElement).value as Lang));
   document.getElementById('deadline')?.addEventListener('change', (e) => { deadlineMode = (e.target as HTMLInputElement).checked; });
-  document.getElementById('pro')?.addEventListener('change', (e) => { proMode = (e.target as HTMLInputElement).checked; });
   document.getElementById('start')?.addEventListener('click', startNewRun);
   document.getElementById('reset-stats')?.addEventListener('click', () => {
     stats = { bestScore: 0, bestStreak: 0, runs: 0, learned: [], kind: { real: { correct: 0, total: 0 }, fake: { correct: 0, total: 0 } } };
@@ -258,9 +234,8 @@ function wireHome() {
 
 function startNewRun() {
   const seed = Math.floor(Math.random() * 2 ** 31);
-  state = startRun(seed, deadlineMode ? 'deadline' : 'classic', proMode, questionBank.questions);
+  state = startRun(seed, deadlineMode ? 'deadline' : 'classic', false, questionBank.questions);
   revealResult = null;
-  hintRevealed = false;
   runRecorded = false;
   if (state.order.length === 0) {
     state = null;
@@ -299,16 +274,6 @@ function wireQuestion() {
   document.querySelectorAll<HTMLButtonElement>('.answer-btn').forEach((b) =>
     b.addEventListener('click', () => submitAnswer(b.dataset.choice as Answer))
   );
-  document.querySelectorAll<HTMLButtonElement>('.hint-reveal').forEach((b) =>
-    b.addEventListener('click', () => revealHint())
-  );
-}
-
-function revealHint() {
-  if (!state || revealResult !== null || hintRevealed || state.pro) return;
-  hintRevealed = true;
-  state = { ...state, score: Math.max(0, state.score - HINT_COST) };
-  render();
 }
 
 function submitAnswer(choice: Answer) {
@@ -323,7 +288,6 @@ function submitAnswer(choice: Answer) {
 function wireReveal() {
   document.getElementById('next')?.addEventListener('click', () => {
     revealResult = null;
-    hintRevealed = false;
     render();
     if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
       startDeadlineIfNeeded();
@@ -354,7 +318,6 @@ document.addEventListener('keydown', (e) => {
   if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
     if (e.key === 'ArrowLeft') { e.preventDefault(); submitAnswer('fake'); }
     else if (e.key === 'ArrowRight') { e.preventDefault(); submitAnswer('real'); }
-    else if (e.key === 'h' || e.key === 'H') revealHint();
     return;
   }
   if (state && revealResult !== null && (e.key === 'Enter' || e.key === ' ')) {

@@ -56,7 +56,7 @@ async function ensureBuild() {
   assert.ok(fs.existsSync(path.join(ROOT, 'dist/index.html')), 'vite build produced dist/index.html');
 }
 
-test('UI smoke: start → hint → keyboard answer → reveal → three wrongs → end screen', async () => {
+test('UI smoke: start → keyboard answer → reveal → three wrongs → end screen', async () => {
   await ensureBuild();
   const { server, url } = await startServer(path.join(ROOT, 'dist'));
   try {
@@ -72,14 +72,13 @@ test('UI smoke: start → hint → keyboard answer → reveal → three wrongs �
     assert.ok(footerText.includes('EU Transparency Register'), 'footer names the data source');
     assert.ok(/\d{2}[/.]\d{2}[/.]\d{4}/.test(footerText), 'footer cites the snapshot date');
     assert.ok(footerText.includes('invented for this game'), 'footer states the fakes disclaimer');
-    assert.ok(doc.querySelectorAll('.mode-toggle input').length >= 2, 'deadline and pro mode toggles offered');
+    assert.equal(doc.querySelectorAll('.mode-toggle input').length, 1, 'deadline mode toggle offered');
 
     doc.getElementById('start').click();
     await waitFor(doc, '.org-name');
     assert.ok(doc.querySelector('.org-name').textContent.length > 10, 'organisation name shown large');
     assert.equal(doc.querySelectorAll('.answer-btn').length, 2, 'exactly two answer buttons');
     assert.ok(doc.querySelector('.answer-real') && doc.querySelector('.answer-fake'), 'REAL and FAKE buttons present');
-    assert.equal(doc.querySelectorAll('.hint-reveal').length, 1, 'single masked hint before answering');
 
     const bank = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/question-bank.json'), 'utf8'));
     const currentQuestion = () => {
@@ -88,13 +87,6 @@ test('UI smoke: start → hint → keyboard answer → reveal → three wrongs �
       assert.ok(q, `name "${name}" comes from the bank`);
       return q;
     };
-
-    // Reveal the hint: costs 25, floored at 0 on a fresh run.
-    doc.querySelector('.hint-reveal').click();
-    await sleep(200);
-    assert.equal(doc.querySelectorAll('.hint-reveal').length, 0, 'hint unmasked after revealing');
-    assert.ok(doc.querySelector('.hints td').textContent.includes('·'), 'claimed sector & country visible');
-    assert.equal(Number(doc.querySelector('.score').textContent), 0, 'hint penalty floors the score at zero');
 
     // Keyboard: ArrowRight answers REAL.
     let q = currentQuestion();
@@ -110,8 +102,7 @@ test('UI smoke: start → hint → keyboard answer → reveal → three wrongs �
     doc.querySelector(q.answer === 'real' ? '.answer-real' : '.answer-fake').click();
     reveal = await waitFor(doc, '.reveal');
     assert.ok(doc.querySelector('.reveal-verdict').textContent.includes('Correct'), 'correct answer acknowledged');
-    // First correct answer scored 100 (score was floored at 0 by the hint
-    // penalty), the second correct answer adds the streak bonus: 100 + 125.
+    // The first correct answer scores 100, the second adds the streak bonus: 100 + 125.
     assert.equal(Number(doc.querySelector('.score').textContent), 225, 'two corrects in a row score 100 + 125');
     if (q.answer === 'real') {
       const link = doc.querySelector('.register-link');
