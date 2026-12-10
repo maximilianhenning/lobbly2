@@ -122,7 +122,8 @@ function questionScreen(): string {
 
 function hintBlock(q: Question): string {
   if (state?.pro) return `<p class="muted small hint-penalty">${t(lang, 'card.proMode')}</p>`;
-  if (revealResult !== null || hintRevealed) {
+  if (revealResult !== null) return '';
+  if (hintRevealed) {
     return `
       <table class="hints" aria-label="${t(lang, 'card.hint')}">
         <tr><th>${t(lang, 'card.hint')}</th><td>${esc(q.sector)} · ${esc(q.country)}</td></tr>
@@ -149,8 +150,8 @@ function revealPanel(): string {
       <div><dt>${t(lang, 'reveal.country')}</dt><dd>${esc(q.country)}</dd></div>
       <div><dt>${t(lang, 'reveal.category')}</dt><dd>${esc(q.category ?? '')}</dd></div>
       <div><dt>${t(lang, 'reveal.sector')}</dt><dd>${esc(q.sector)}</dd></div>
+      ${q.budgetBand ? `<div><dt>${t(lang, 'reveal.bandLabel')}</dt><dd>${esc(q.budgetBand)}</dd></div>` : ''}
     </dl>
-    <p class="reveal-band">${esc(q.budgetBand ? t(lang, 'reveal.band', { band: q.budgetBand }) : '')}</p>
     <a class="register-link" href="${q.registerUrl}" target="_blank" rel="noopener noreferrer">${t(lang, 'reveal.registerEntry')}</a>
     <p class="muted small">${t(lang, 'reveal.selfDeclared')}</p>` : `
     <p class="reveal-fake-note">${t(lang, 'reveal.fakeNote')}</p>
