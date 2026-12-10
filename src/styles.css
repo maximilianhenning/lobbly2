@@ -40,11 +40,11 @@ body {
 }
 
 h1 { font-family: var(--serif); font-size: 2.2rem; margin: 0.2em 0; letter-spacing: 0.5px; }
-h2 { font-family: var(--serif); font-size: 1.2rem; margin: 1.2em 0 0.4em; }
+h2 { font-family: var(--serif); font-size: 1.2rem; margin: 0.9em 0 0.35em; }
 h3 { font-size: 0.95rem; margin: 1em 0 0.3em; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
 
 .tagline { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--eu-blue); margin: 0 0 0.8em; }
-.explainer { margin: 0 0 0.8em; }
+.explainer { margin: 0 0 0.6em; }
 
 .card.home { text-align: center; }
 .home .settings { justify-content: center; }
@@ -56,11 +56,11 @@ h3 { font-size: 0.95rem; margin: 1em 0 0.3em; color: var(--muted); text-transfor
   background: var(--eu-blue);
   border-radius: 6px;
   padding: 8px;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 .stars12 { display: flex; gap: 6px; color: var(--eu-yellow); font-size: 0.7rem; flex-wrap: wrap; justify-content: center; }
 
-.settings { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin: 0 0 1.2em; }
+.settings { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin: 0 0 0.8em; }
 .lang-select { display: flex; gap: 8px; align-items: center; font-size: 0.9rem; color: var(--muted); }
 .mode-toggle { display: flex; gap: 8px; align-items: center; font-size: 0.9rem; color: var(--muted); }
 
@@ -81,7 +81,7 @@ select:focus-visible, .btn:focus-visible, .answer-btn:focus-visible, a:focus-vis
 .btn.ghost { background: transparent; color: var(--muted); }
 .btn:hover { border-color: var(--eu-blue); }
 
-.stats-box { margin-top: 1.6em; border-top: 1px solid var(--line); padding-top: 0.6em; }
+.stats-box { margin-top: 1em; border-top: 1px solid var(--line); padding-top: 0.5em; }
 .stats-list { display: flex; gap: 28px; margin: 0.4em 0; flex-wrap: wrap; }
 .stats-list div { display: flex; flex-direction: column; }
 .stats-list dt { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
