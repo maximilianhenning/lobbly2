@@ -45,13 +45,6 @@ h3 { font-size: 0.95rem; margin: 1em 0 0.3em; color: var(--muted); text-transfor
 
 .tagline { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--eu-blue); margin: 0 0 0.8em; }
 .explainer { margin: 0 0 0.8em; }
-.register-note {
-  border-left: 4px solid var(--eu-yellow);
-  background: #fdf6db;
-  padding: 10px 14px;
-  font-size: 0.95rem;
-  margin: 0 0 1.2em;
-}
 
 .card.home { text-align: center; }
 .home .settings { justify-content: center; }

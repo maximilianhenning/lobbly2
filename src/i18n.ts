@@ -12,7 +12,6 @@ type Dict = Record<string, string>;
 const en: Dict = {
   'app.title': 'Too Real To Be True',
   'app.explainer': 'Some of these lobby organisations are registered with the EU Transparency Register. Some we made up for this game. Can you tell the difference?',
-  'app.registerNote': 'Every REAL answer links to its official register entry, so it can be verified in one click. Every FAKE answer is invented for this game and is not claimed to exist. Warning: it\u2019s harder than it sounds, and that\u2019s the point.',
   'app.start': 'Start a run',
   'app.deadline': 'Deadline mode (10 s per question)',
   'app.language': 'Language',
@@ -64,7 +63,6 @@ const en: Dict = {
 const fr: Dict = {
   'app.title': 'Too Real To Be True',
   'app.explainer': 'Certaines de ces organisations de lobby sont inscrites au registre de transparence de l\u2019UE. D\u2019autres, nous les avons inventées pour ce jeu. Ferez-vous la différence ?',
-  'app.registerNote': 'Chaque réponse RÉELLE renvoie à la fiche officielle du registre, vérifiable en un clic. Chaque réponse FAUSSE est inventée pour ce jeu et n\u2019est présentée nulle part comme existante. Attention : c\u2019est plus difficile qu\u2019il n\u2019y paraît, et c\u2019est le but.',
   'app.start': 'Lancer une partie',
   'app.deadline': 'Mode « deadline » (10 s par question)',
   'app.language': 'Langue',
@@ -116,7 +114,6 @@ const fr: Dict = {
 const de: Dict = {
   'app.title': 'Too Real To Be True',
   'app.explainer': 'Manche dieser Lobbyorganisationen sind im EU-Transparenzregister eingetragen. Andere haben wir für dieses Spiel erfunden. Merken Sie den Unterschied?',
-  'app.registerNote': 'Jede ECHT-Antwort verlinkt auf den offiziellen Registereintrag, mit einem Klick überprüfbar. Jede ERFUNDENE Antwort ist für dieses Spiel erfunden und behauptet nirgendwo, zu existieren. Warnung: Es ist schwerer, als es klingt \u2014 genau so ist es gedacht.',
   'app.start': 'Runde starten',
   'app.deadline': 'Deadline-Modus (10 Sek. pro Frage)',
   'app.language': 'Sprache',
@@ -168,7 +165,6 @@ const de: Dict = {
 const es: Dict = {
   'app.title': 'Too Real To Be True',
   'app.explainer': 'Algunas de estas organizaciones de lobby están inscritas en el Registro de Transparencia de la UE. Otras las hemos inventado para este juego. ¿Sabrás distinguirlas?',
-  'app.registerNote': 'Cada respuesta REAL enlaza a su ficha oficial del registro, verificable con un clic. Cada respuesta FALSA está inventada para este juego y no se afirma que exista. Aviso: es más difícil de lo que parece, y esa es la idea.',
   'app.start': 'Empezar partida',
   'app.deadline': 'Modo con plazo (10 s por pregunta)',
   'app.language': 'Idioma',
