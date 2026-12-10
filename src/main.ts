@@ -129,8 +129,7 @@ function revealPanel(): string {
       <div><dt>${t(lang, 'reveal.sector')}</dt><dd>${esc(q.sector)}</dd></div>
       ${q.budgetBand ? `<div><dt>${t(lang, 'reveal.bandLabel')}</dt><dd>${esc(q.budgetBand)}</dd></div>` : ''}
     </dl>
-    <a class="register-link" href="${q.registerUrl}" target="_blank" rel="noopener noreferrer">${t(lang, 'reveal.registerEntry')}</a>
-    <p class="muted small">${t(lang, 'reveal.selfDeclared')}</p>` : `
+    <a class="register-link" href="${q.registerUrl}" target="_blank" rel="noopener noreferrer">${t(lang, 'reveal.registerEntry')}</a>` : `
     <p class="reveal-fake-note">${t(lang, 'reveal.fakeNote')}</p>
     <p class="contrast-title">${t(lang, 'reveal.contrastTitle')}</p>
     <ul class="contrast">
