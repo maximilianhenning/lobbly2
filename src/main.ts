@@ -121,9 +121,9 @@ function revealPanel(): string {
   const { correct, gained } = revealResult;
   const real = q.answer === 'real';
   const details = real ? `
-    <p class="reveal-real-since">${esc(q.registeredSince ? t(lang, 'reveal.realSince', { year: q.registeredSince }) : '')}</p>
     <dl class="register-details">
       <div><dt>${t(lang, 'reveal.registerId')}</dt><dd>${esc(q.registerId ?? '')}</dd></div>
+      ${q.registeredSince ? `<div><dt>${t(lang, 'reveal.registeredSince')}</dt><dd>${esc(q.registeredSince)}</dd></div>` : ''}
       <div><dt>${t(lang, 'reveal.country')}</dt><dd>${esc(q.country)}</dd></div>
       <div><dt>${t(lang, 'reveal.category')}</dt><dd>${esc(q.category ?? '')}</dd></div>
       <div><dt>${t(lang, 'reveal.sector')}</dt><dd>${esc(q.sector)}</dd></div>
@@ -145,6 +145,7 @@ function revealPanel(): string {
     </p>
     <p class="reveal-kind ${real ? 'kind-real' : 'kind-fake'}">${real ? t(lang, 'reveal.realTitle') : t(lang, 'reveal.fakeTitle')}</p>
     <button class="btn primary" id="next">${t(lang, 'reveal.continue')}</button>
+    <div class="reveal-divider" role="presentation"></div>
     ${details}
   </div>`;
 }
