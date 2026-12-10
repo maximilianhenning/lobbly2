@@ -140,10 +140,9 @@ function revealPanel(): string {
   <div class="reveal" aria-live="polite">
     <p class="reveal-verdict ${correct ? 'verdict-correct' : 'verdict-wrong'}">
       <span class="verdict-icon" aria-hidden="true">${correct ? '✓' : '✗'}</span>
-      <span>${correct ? t(lang, 'reveal.correct') : t(lang, 'reveal.wrong')}</span>
+      <span>${kindLabel(q.answer)}</span>
       ${correct ? `<span class="gained">${t(lang, 'reveal.gained', { n: gained })}</span>` : ''}
     </p>
-    <p class="reveal-kind ${real ? 'kind-real' : 'kind-fake'}">${real ? t(lang, 'reveal.realTitle') : t(lang, 'reveal.fakeTitle')}</p>
     <button class="btn primary" id="next">${t(lang, 'reveal.continue')}</button>
     <div class="reveal-divider" role="presentation"></div>
     ${details}

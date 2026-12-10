@@ -101,7 +101,8 @@ test('UI smoke: start → keyboard answer → reveal → three wrongs → end sc
     q = currentQuestion();
     doc.querySelector(q.answer === 'real' ? '.answer-real' : '.answer-fake').click();
     reveal = await waitFor(doc, '.reveal');
-    assert.ok(doc.querySelector('.reveal-verdict').textContent.includes('Correct'), 'correct answer acknowledged');
+    assert.ok(doc.querySelector('.reveal-verdict').textContent.includes(q.answer === 'real' ? 'Real' : 'Made up'), 'verdict names the kind and is green when correct');
+    assert.ok(doc.querySelector('.reveal-verdict').classList.contains('verdict-correct'), 'correct answer marked in green');
     // The first correct answer scores 100, the second adds the streak bonus: 100 + 125.
     assert.equal(Number(doc.querySelector('.score').textContent), 225, 'two corrects in a row score 100 + 125');
     if (q.answer === 'real') {

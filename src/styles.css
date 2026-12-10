@@ -161,9 +161,6 @@ select:focus-visible, .btn:focus-visible, .answer-btn:focus-visible, a:focus-vis
 .verdict-wrong { color: var(--bad); }
 .gained { color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
 
-.reveal-kind { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; margin: 0.2em 0 0.5em; }
-.kind-real { color: var(--eu-blue); }
-.kind-fake { color: var(--bad); }
 .reveal-divider { border-top: 1px solid var(--line); margin: 14px 0 10px; }
 .reveal-fake-note { max-width: 480px; margin: 0 auto 0.8em; }
 
