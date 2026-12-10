@@ -53,6 +53,9 @@ h3 { font-size: 0.95rem; margin: 1em 0 0.3em; color: var(--muted); text-transfor
   margin: 0 0 1.2em;
 }
 
+.card.home { text-align: center; }
+.home .settings { justify-content: center; }
+
 .flag {
   display: flex;
   align-items: center;

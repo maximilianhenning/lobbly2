@@ -52,7 +52,6 @@ function homeScreen(): string {
   <section class="card home">
     <div class="flag"><span class="stars12">${Array.from({ length: 12 }, () => '<span>★</span>').join('')}</span></div>
     <h1>${t(lang, 'app.title')}</h1>
-    <p class="tagline">${t(lang, 'app.tagline')}</p>
     <p class="explainer">${t(lang, 'app.explainer')}</p>
     <p class="register-note">${t(lang, 'app.registerNote')}</p>
     <div class="settings">
