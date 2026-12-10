@@ -112,8 +112,8 @@ function questionScreen(): string {
     ${showReveal ? revealPanel() : `
       <p class="options-label" id="options-label">${t(lang, 'card.question')} <span class="muted key-hint">${t(lang, 'card.keyHint')}</span></p>
       <div class="answers" role="group" aria-labelledby="options-label">
-        <button class="answer-btn answer-real" data-choice="real" aria-keyshortcuts="ArrowLeft">${t(lang, 'card.real')} <span class="key">←</span></button>
-        <button class="answer-btn answer-fake" data-choice="fake" aria-keyshortcuts="ArrowRight">${t(lang, 'card.fake')} <span class="key">→</span></button>
+        <button class="answer-btn answer-fake" data-choice="fake" aria-keyshortcuts="ArrowLeft">${t(lang, 'card.fake')} <span class="key">←</span></button>
+        <button class="answer-btn answer-real" data-choice="real" aria-keyshortcuts="ArrowRight">${t(lang, 'card.real')} <span class="key">→</span></button>
       </div>
       ${state.mode === 'deadline' ? `<div class="deadline"><div class="deadline-bar" style="width:${(deadlineRemaining / DEADLINE_SECONDS) * 100}%"></div><span>${deadlineRemaining}${t(lang, 'card.deadlineLeft')}</span></div>` : ''}
     `}
@@ -167,8 +167,8 @@ function revealPanel(): string {
     </p>
     ${!correct && chosen ? `<p class="chosen muted">${t(lang, 'reveal.youSaid', { choice: kindLabel(chosen) })}</p>` : ''}
     <p class="reveal-kind ${real ? 'kind-real' : 'kind-fake'}">${real ? t(lang, 'reveal.realTitle') : t(lang, 'reveal.fakeTitle')}</p>
-    ${details}
     <button class="btn primary" id="next">${t(lang, 'reveal.continue')}</button>
+    ${details}
   </div>`;
 }
 
@@ -352,8 +352,8 @@ function wireEnd() {
 
 document.addEventListener('keydown', (e) => {
   if (state && revealResult === null && state.lives > 0 && state.index < state.order.length) {
-    if (e.key === 'ArrowLeft') { e.preventDefault(); submitAnswer('real'); }
-    else if (e.key === 'ArrowRight') { e.preventDefault(); submitAnswer('fake'); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); submitAnswer('fake'); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); submitAnswer('real'); }
     else if (e.key === 'h' || e.key === 'H') revealHint();
     return;
   }

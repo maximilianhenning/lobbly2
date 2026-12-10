@@ -96,9 +96,9 @@ test('UI smoke: start → hint → keyboard answer → reveal → three wrongs �
     assert.ok(doc.querySelector('.hints td').textContent.includes('·'), 'claimed sector & country visible');
     assert.equal(Number(doc.querySelector('.score').textContent), 0, 'hint penalty floors the score at zero');
 
-    // Keyboard: ArrowLeft answers REAL.
+    // Keyboard: ArrowRight answers REAL.
     let q = currentQuestion();
-    doc.dispatchEvent(new window.KeyboardEvent('keydown', { key: q.answer === 'real' ? 'ArrowLeft' : 'ArrowRight', bubbles: true }));
+    doc.dispatchEvent(new window.KeyboardEvent('keydown', { key: q.answer === 'real' ? 'ArrowRight' : 'ArrowLeft', bubbles: true }));
     let reveal = await waitFor(doc, '.reveal');
     assert.ok(reveal, 'reveal panel shows after keyboard answer');
 
